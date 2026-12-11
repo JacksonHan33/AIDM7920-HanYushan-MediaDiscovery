@@ -10,4 +10,4 @@ Architecture: portable scripts under scripts/ci, a checked-in shared Xcode schem
 - [ ] Commit/push only CI files and reviewed non-health capture evidence. Follow actual GitHub execution until final status; investigate failures from logs.
 - [ ] Record the observed run URL/commit/result. Do not call an unsigned ZIP an installable release or claim UI tests/clinical evidence.
 
-Runner choice verified from actions/runner-images images/macos/macos-15-Readme.md on 2026-12-12: /Applications/Xcode_26.3.app, iOS26.2 SDK. No system modification or Xcode download is required. A missing runner toolchain must fail explicitly rather than lowering the deployment target.
+Runner inventory verified from actions/runner-images images/macos/macos-15-Readme.md on 2026-12-12: /Applications/Xcode_26.3.app, iOS26.2 SDK. The initial generic macos-15 label queued on ARM and failed to acquire capacity; corrected to the official macos-15-intel x64 label. No system modification or Xcode download is required. A missing runner toolchain must fail explicitly rather than lowering the deployment target.

@@ -1,0 +1,14 @@
+{
+  "attempts": [
+    {
+      "commit": "da34c1ea7ebd6ae2b9c427393fea1be70830f37a",
+      "run_id": 48825445563,
+      "url": "https://github.com/JacksonHan33/AIDM7920-HanYushan-MediaDiscovery/actions/runs/48825445563",
+      "workflow_conclusion": "failure",
+      "job_conclusion": "cancelled",
+      "steps_executed": false,
+      "cause": "Hosted ARM runner not acquired; GitHub annotation cites capacity constraints",
+      "correction": "Use macos-15-intel label verified in actions/runner-images README"
+    }
+  ]
+}
