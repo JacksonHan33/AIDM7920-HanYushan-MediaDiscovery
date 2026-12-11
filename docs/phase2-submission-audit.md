@@ -52,3 +52,12 @@
 - 用图像生成工具重画五件存在透视/朝向问题的素材：两组书、台灯、信封、桌面明信片。生产PNG：`product/ios/MoodCheck/SeasideDeskCorrections.png`，透明通道已检查；提示词与来源见`docs/seaside-art-corrections.md`。
 - 坐标在同一模型内定义；上方暖色书与下方蓝色书接触，信封移到桌沿以内，桌面明信片改为俯视平放。旧自动归位坐标迁移到新构图；自由摆放坐标不自动改写。
 - 已执行22物品保存/恢复/空状态/层级/托盘/旧坐标迁移检查、原桌面检查、App模型检查、Python目录测试，以及未签名iOS构建。离屏预览不等于真机截图，仍需学生在手机上检查。
+
+
+## Delivery progress update — 2026-12-12
+
+The tables above describe the original audit snapshot, not the latest repository state. Complete native iOS sources/assets/tests were pushed in5fc32b3. Eight reviewed non-health phone screenshots are now tracked in `evaluation/media/screenshots/`; the student's personal history screenshot and unedited silent recording remain in ignored local raw storage. The student separately confirmed BGM is audible in the app. Sampled media review does not mark every lifecycle test as independently passed.
+
+CI and unsigned build-artifact delivery are now implemented and actually passed on GitHub: run48829872329, verified source f525d007eff521eaa64d8cd2957faa9d8c1f6b15, five Python tests, nine Swift suites,1,500-title/resource checks, unsigned Release build and45,347,979-byte artifact upload. The first ARM runner-capacity failure and the Intel correction remain documented. See `docs/ci-delivery.md` and `evaluation/ci-attempts.json`.
+
+Remaining submission work: current1,500-title statistics/codebook/evidence-to-feature narrative, Phase2 report/README/references/AI-use/self-evaluation, reviewer access, numbered Releases and matching final submission attachments. No release, App Store deployment or Moodle submission is implied by CI success.

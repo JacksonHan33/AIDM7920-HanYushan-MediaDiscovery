@@ -19,8 +19,16 @@ python3 scripts/ci/check_assets.py
 
 Outputs go to ignored `build/ci/`. Automated checks exercise models, timing, filters, persistence, layout constraints, actual artwork support points and audio files. They do not automate the phone UI or establish health effects. Existing Xcode actor-isolation/Text deprecation warnings are retained; they are not hidden with compiler flags.
 
-Observed GitHub run results will be recorded only after the workflow actually executes.
+Actual hosted execution results are recorded in `evaluation/ci-attempts.json`; see the verified successful run below.
 
 ## First hosted attempt and runner correction
 
 Run48825445563 did not acquire an ARM hosted runner; GitHub cancelled the job after repeated attempts, with no test steps executed. Its annotation states “The job was not acquired by Runner of type hosted even after multiple attempts” and cites ARM capacity constraints. The official runner-images README maps `macos-15` to ARM and `macos-15-intel` to x64, so the workflow now uses the explicit Intel label matching the verified software inventory. This infrastructure failure is retained as evidence, not reported as a test pass.
+
+## Verified successful hosted run
+
+- Run: [48829872329](https://github.com/JacksonHan33/AIDM7920-HanYushan-MediaDiscovery/actions/runs/48829872329), for source/workflow commit `f525d007eff521eaa64d8cd2957faa9d8c1f6b15`.
+- Xcode26.3 on `macos-15-intel`: five Python tests and all nine Swift suites passed. Catalog/icon/resource checks passed (1,500 films,15 resource files).
+- Actual unsigned Release build log contains `BUILD SUCCEEDED` at2026-12-12 00:58:47 Hong Kong. The built bundle passed packaging validation.
+- Artifact16546864587 finalized and uploaded successfully:45,347,979 bytes. Open the run's **Artifacts** section to download the build evidence ZIP. Retention expires2027-01-10T16:58:52Z; retain any required submission copy before expiration.
+- Report-only follow-up commits may use `[skip ci]`; no app/workflow/test changes are made by those documentation commits. The successful run above identifies the exact verified build revision.

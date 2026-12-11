@@ -9,6 +9,34 @@
       "steps_executed": false,
       "cause": "Hosted ARM runner not acquired; GitHub annotation cites capacity constraints",
       "correction": "Use macos-15-intel label verified in actions/runner-images README"
+    },
+    {
+      "commit": "f525d007eff521eaa64d8cd2957faa9d8c1f6b15",
+      "run_id": 48829872329,
+      "job_id": 150141051241,
+      "url": "https://github.com/JacksonHan33/AIDM7920-HanYushan-MediaDiscovery/actions/runs/48829872329",
+      "workflow_conclusion": "success",
+      "job_conclusion": "success",
+      "runner": "macos-15-intel",
+      "xcode": "26.3",
+      "python_tests": 5,
+      "swift_suites": 9,
+      "catalog_titles": 1500,
+      "bundled_resources_checked": 15,
+      "unsigned_release_build": "BUILD SUCCEEDED",
+      "build_succeeded_at_utc": "2026-12-11T16:58:47Z",
+      "artifact": {
+        "id": 16546864587,
+        "name": "MoodHarbour-build-evidence-f525d007eff521eaa64d8cd2957faa9d8c1f6b15",
+        "size_in_bytes": 45347979,
+        "digest": "sha256:7c64095b2b0f482f57dba58c4a28c37665fa19db75d883c2f0dc55a3bddf605f",
+        "expires_at_utc": "2027-01-10T16:58:52Z"
+      },
+      "verification": "Observed completed success through GitHub API; fetched job log confirms nine PASS suite lines, five Python tests, BUILD SUCCEEDED, built-bundle validation and finalized artifact upload",
+      "limitations": [
+        "Unsigned build artifact, not direct phone installation",
+        "Automated checks do not replace phone UI acceptance or establish clinical effects"
+      ]
     }
   ]
 }
