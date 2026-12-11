@@ -28,3 +28,6 @@ DerivedData/
 moodharbor-history.json
 mood-harbour-sticker-desk-v2.json
 /evaluation/media/raw/
+
+# Reproducible CI output (uploaded as Actions artifacts)
+/build/

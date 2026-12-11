@@ -1,0 +1,15 @@
+{
+  "review_date": "2026-12-12",
+  "duration_seconds": 132.50166666666667,
+  "video_dimensions": [
+    1180,
+    2556
+  ],
+  "video_decode": "passed using FFmpeg software decode; 12 sampled frames inspected, not a frame-by-frame manual review",
+  "audio_tracks": 1,
+  "audio_check": "Full audio decoded at 8000Hz mono; all 1060000 samples zero",
+  "audio_is_silent": true,
+  "music_in_app": "User explicitly confirmed BGM audible on phone; recording alone has no sound",
+  "original_recording": "Stored locally under ignored raw/; not published",
+  "source_zip_modified": false
+}

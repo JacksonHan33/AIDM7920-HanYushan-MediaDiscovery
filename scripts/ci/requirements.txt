@@ -1,0 +1,3 @@
+# Only dependencies used by the existing offline tests and asset validation.
+numpy==2.0.2
+pillow==11.3.0

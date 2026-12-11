@@ -1,0 +1,70 @@
+{
+  "review_date": "2026-12-12",
+  "selected_screenshots": [
+    {
+      "file": "screenshots/01-launch.png",
+      "original": "IMG_9402.PNG",
+      "width": 1179,
+      "height": 2556,
+      "sha256": "3a19e7871bf312d459b0c4aa4809db2c5ada117269727ec16e1e3c1aa69c8e87",
+      "description": "Reviewed original phone screenshot; unmodified"
+    },
+    {
+      "file": "screenshots/02-film-filter.png",
+      "original": "IMG_9403.PNG",
+      "width": 1179,
+      "height": 2556,
+      "sha256": "7dcf3887ae7d8e371fc8cbb0298e64557e9cde9537e8f598c835e30e17cacd4b",
+      "description": "Reviewed original phone screenshot; unmodified"
+    },
+    {
+      "file": "screenshots/03-filtered-films.png",
+      "original": "IMG_9404.PNG",
+      "width": 1179,
+      "height": 2556,
+      "sha256": "905b682b9819526018a6392866a86b928e881adc48bf7d36233b0e36961d286b",
+      "description": "Reviewed original phone screenshot; unmodified"
+    },
+    {
+      "file": "screenshots/04-cafe-empty.png",
+      "original": "IMG_9407.PNG",
+      "width": 1179,
+      "height": 2556,
+      "sha256": "1e751f8aa9e0c301054d1cced2db342cb6f7ab21831da58729cf0f9c7d0e4e18",
+      "description": "Reviewed original phone screenshot; unmodified"
+    },
+    {
+      "file": "screenshots/05-cafe-complete.png",
+      "original": "IMG_9408.PNG",
+      "width": 1179,
+      "height": 2556,
+      "sha256": "ae3013d2e1b37f422504e4cd85d799b0239baa4e28c88230d22328d84453170d",
+      "description": "Reviewed original phone screenshot; unmodified"
+    },
+    {
+      "file": "screenshots/06-scene-gallery.png",
+      "original": "IMG_9410.PNG",
+      "width": 1179,
+      "height": 2556,
+      "sha256": "080f1a83ec5a023d3d6dfb56936cdc754de7c013add9130d3f62feb5eb42b69c",
+      "description": "Reviewed original phone screenshot; unmodified"
+    },
+    {
+      "file": "screenshots/07-seaside-complete.png",
+      "original": "IMG_9411.PNG",
+      "width": 1179,
+      "height": 2556,
+      "sha256": "a0b9d8182c656f8b2193fc7eb101768651f8e078e10ea823da669e148c487edb",
+      "description": "Reviewed original phone screenshot; unmodified"
+    },
+    {
+      "file": "screenshots/08-flower-shop-complete.png",
+      "original": "IMG_9412.PNG",
+      "width": 1179,
+      "height": 2556,
+      "sha256": "14abee7455d2311d32a23bc83cfb28308ab7b080fbd193df45284a221fab50f3",
+      "description": "Reviewed original phone screenshot; unmodified"
+    }
+  ],
+  "local_only": "History screenshot and full recording remain under ignored raw/; they contain personal mood/stress information."
+}

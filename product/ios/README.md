@@ -10,4 +10,4 @@ No API key is required to browse the bundled metadata. Poster images use archive
 
 The app uses the approved light coastal theme even when iOS is in Dark Mode. Personal mood, activity and scene records stay on the device. Health access is optional and user initiated; the app does not diagnose stress or establish a therapeutic effect.
 
-`Assets.xcassets` and the scene/music resources are part of the app and must be retained. Xcode personal state and build products are intentionally excluded from version control. Existing standalone Swift and Python checks are in the repository's `tests/` directory; CI packaging is the next delivery task.
+`Assets.xcassets` and the scene/music resources are part of the app and must be retained. Xcode personal state and build products are intentionally excluded from version control. Existing standalone Swift and Python checks are in the repository's `tests/` directory. Automated execution and unsigned build artifacts are configured in `.github/workflows/mood-harbour-ci.yml`; see `docs/ci-delivery.md` at repository root.
