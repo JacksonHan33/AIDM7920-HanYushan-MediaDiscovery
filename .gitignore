@@ -6,3 +6,25 @@
 __pycache__/
 *.pyc
 .DS_Store
+
+# Local environment variants (keep only explicit examples)
+.env.*
+!.env.example
+!.env.sample
+
+# Xcode personal state, build products and signing material
+**/xcuserdata/
+*.xcuserstate
+DerivedData/
+*.xcarchive/
+*.app/
+*.dSYM/
+*.ipa
+*.mobileprovision
+*.p12
+*.p8
+
+# Personal device records and unreviewed capture originals
+moodharbor-history.json
+mood-harbour-sticker-desk-v2.json
+/evaluation/media/raw/

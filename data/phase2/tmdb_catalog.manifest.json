@@ -1,0 +1,366 @@
+{
+  "retrieved_at_utc": "2026-11-20T02:20:55.511327+00:00",
+  "source": "https://api.themoviedb.org/3",
+  "display_language": "zh-CN",
+  "cohorts": [
+    {
+      "language": "zh",
+      "page": 1,
+      "retrieved": 20
+    },
+    {
+      "language": "zh",
+      "page": 2,
+      "retrieved": 20
+    },
+    {
+      "language": "zh",
+      "page": 3,
+      "retrieved": 20
+    },
+    {
+      "language": "zh",
+      "page": 4,
+      "retrieved": 20
+    },
+    {
+      "language": "zh",
+      "page": 5,
+      "retrieved": 20
+    },
+    {
+      "language": "zh",
+      "page": 6,
+      "retrieved": 20
+    },
+    {
+      "language": "zh",
+      "page": 7,
+      "retrieved": 20
+    },
+    {
+      "language": "zh",
+      "page": 8,
+      "retrieved": 20
+    },
+    {
+      "language": "zh",
+      "page": 9,
+      "retrieved": 20
+    },
+    {
+      "language": "zh",
+      "page": 10,
+      "retrieved": 20
+    },
+    {
+      "language": "cn",
+      "page": 1,
+      "retrieved": 20
+    },
+    {
+      "language": "cn",
+      "page": 2,
+      "retrieved": 20
+    },
+    {
+      "language": "cn",
+      "page": 3,
+      "retrieved": 20
+    },
+    {
+      "language": "cn",
+      "page": 4,
+      "retrieved": 20
+    },
+    {
+      "language": "cn",
+      "page": 5,
+      "retrieved": 20
+    },
+    {
+      "language": "cn",
+      "page": 6,
+      "retrieved": 20
+    },
+    {
+      "language": "cn",
+      "page": 7,
+      "retrieved": 20
+    },
+    {
+      "language": "cn",
+      "page": 8,
+      "retrieved": 20
+    },
+    {
+      "language": "cn",
+      "page": 9,
+      "retrieved": 20
+    },
+    {
+      "language": "cn",
+      "page": 10,
+      "retrieved": 20
+    },
+    {
+      "language": "en",
+      "page": 1,
+      "retrieved": 20
+    },
+    {
+      "language": "en",
+      "page": 2,
+      "retrieved": 20
+    },
+    {
+      "language": "en",
+      "page": 3,
+      "retrieved": 20
+    },
+    {
+      "language": "en",
+      "page": 4,
+      "retrieved": 20
+    },
+    {
+      "language": "en",
+      "page": 5,
+      "retrieved": 20
+    },
+    {
+      "language": "en",
+      "page": 6,
+      "retrieved": 20
+    },
+    {
+      "language": "en",
+      "page": 7,
+      "retrieved": 20
+    },
+    {
+      "language": "en",
+      "page": 8,
+      "retrieved": 20
+    },
+    {
+      "language": "en",
+      "page": 9,
+      "retrieved": 20
+    },
+    {
+      "language": "en",
+      "page": 10,
+      "retrieved": 20
+    },
+    {
+      "language": "ja",
+      "page": 1,
+      "retrieved": 20
+    },
+    {
+      "language": "ja",
+      "page": 2,
+      "retrieved": 20
+    },
+    {
+      "language": "ja",
+      "page": 3,
+      "retrieved": 20
+    },
+    {
+      "language": "ja",
+      "page": 4,
+      "retrieved": 20
+    },
+    {
+      "language": "ja",
+      "page": 5,
+      "retrieved": 20
+    },
+    {
+      "language": "ja",
+      "page": 6,
+      "retrieved": 20
+    },
+    {
+      "language": "ja",
+      "page": 7,
+      "retrieved": 20
+    },
+    {
+      "language": "ja",
+      "page": 8,
+      "retrieved": 20
+    },
+    {
+      "language": "ja",
+      "page": 9,
+      "retrieved": 20
+    },
+    {
+      "language": "ja",
+      "page": 10,
+      "retrieved": 20
+    },
+    {
+      "language": "ko",
+      "page": 1,
+      "retrieved": 20
+    },
+    {
+      "language": "ko",
+      "page": 2,
+      "retrieved": 20
+    },
+    {
+      "language": "ko",
+      "page": 3,
+      "retrieved": 20
+    },
+    {
+      "language": "ko",
+      "page": 4,
+      "retrieved": 20
+    },
+    {
+      "language": "ko",
+      "page": 5,
+      "retrieved": 20
+    },
+    {
+      "language": "ko",
+      "page": 6,
+      "retrieved": 20
+    },
+    {
+      "language": "ko",
+      "page": 7,
+      "retrieved": 20
+    },
+    {
+      "language": "ko",
+      "page": 8,
+      "retrieved": 20
+    },
+    {
+      "language": "ko",
+      "page": 9,
+      "retrieved": 20
+    },
+    {
+      "language": "ko",
+      "page": 10,
+      "retrieved": 20
+    },
+    {
+      "language": "fr",
+      "page": 1,
+      "retrieved": 20
+    },
+    {
+      "language": "fr",
+      "page": 2,
+      "retrieved": 20
+    },
+    {
+      "language": "fr",
+      "page": 3,
+      "retrieved": 20
+    },
+    {
+      "language": "fr",
+      "page": 4,
+      "retrieved": 20
+    },
+    {
+      "language": "fr",
+      "page": 5,
+      "retrieved": 20
+    },
+    {
+      "language": "fr",
+      "page": 6,
+      "retrieved": 20
+    },
+    {
+      "language": "fr",
+      "page": 7,
+      "retrieved": 20
+    },
+    {
+      "language": "fr",
+      "page": 8,
+      "retrieved": 20
+    },
+    {
+      "language": "fr",
+      "page": 9,
+      "retrieved": 20
+    },
+    {
+      "language": "fr",
+      "page": 10,
+      "retrieved": 20
+    },
+    {
+      "language": "es",
+      "page": 1,
+      "retrieved": 20
+    },
+    {
+      "language": "es",
+      "page": 2,
+      "retrieved": 20
+    },
+    {
+      "language": "es",
+      "page": 3,
+      "retrieved": 20
+    },
+    {
+      "language": "es",
+      "page": 4,
+      "retrieved": 20
+    },
+    {
+      "language": "es",
+      "page": 5,
+      "retrieved": 20
+    },
+    {
+      "language": "es",
+      "page": 6,
+      "retrieved": 20
+    },
+    {
+      "language": "es",
+      "page": 7,
+      "retrieved": 20
+    },
+    {
+      "language": "es",
+      "page": 8,
+      "retrieved": 20
+    },
+    {
+      "language": "es",
+      "page": 9,
+      "retrieved": 20
+    },
+    {
+      "language": "es",
+      "page": 10,
+      "retrieved": 20
+    }
+  ],
+  "retrieved_rows": 1400,
+  "unique_movies": 1399,
+  "providers_requested": false,
+  "limitations": [
+    "Popularity-selected language cohorts, not representative market sample",
+    "Language does not establish country",
+    "Missing provider record does not establish unavailability",
+    "No Douban data acquired"
+  ]
+}

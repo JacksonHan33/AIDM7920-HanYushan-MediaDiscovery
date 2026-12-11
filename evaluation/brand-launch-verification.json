@@ -1,0 +1,17 @@
+{
+  "feature": "bay identity and sunrise launch",
+  "ios_typecheck": "passed; one pre-existing Text deprecation warning",
+  "latest_native_build_log": "C8C90CCE-C692-4AA4-88EF-CB091AA48A05",
+  "native_build_errors": 0,
+  "native_build_warnings": 3,
+  "icon": {
+    "size": [
+      1024,
+      1024
+    ],
+    "mode": "RGB"
+  },
+  "static_review": "VoiceOver premature dismissal corrected to explicit entry",
+  "phone_animation_visual_acceptance": "pending user testing",
+  "latest_install_launch": "not independently confirmed after UI automation timed out"
+}

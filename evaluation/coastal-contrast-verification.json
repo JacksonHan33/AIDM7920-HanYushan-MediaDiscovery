@@ -1,0 +1,54 @@
+{
+  "palette_checks": [
+    {
+      "foreground": "ink",
+      "background": "background",
+      "contrast": 10.87
+    },
+    {
+      "foreground": "ink",
+      "background": "softBlue",
+      "contrast": 9.97
+    },
+    {
+      "foreground": "ink",
+      "background": "card",
+      "contrast": 11.64
+    },
+    {
+      "foreground": "secondary",
+      "background": "background",
+      "contrast": 6.02
+    },
+    {
+      "foreground": "secondary",
+      "background": "softBlue",
+      "contrast": 5.53
+    },
+    {
+      "foreground": "secondary",
+      "background": "card",
+      "contrast": 6.45
+    },
+    {
+      "foreground": "accent",
+      "background": "background",
+      "contrast": 5.03
+    },
+    {
+      "foreground": "accent",
+      "background": "softBlue",
+      "contrast": 4.61
+    },
+    {
+      "foreground": "accent",
+      "background": "card",
+      "contrast": 5.38
+    }
+  ],
+  "ios_typecheck": "passed",
+  "native_build": "passed; 0 errors, 3 existing warnings",
+  "phone_visual_acceptance": "pending; rebuild installation with Xcode Run",
+  "native_build_log": "6D6BB63A-2BE2-43B2-94B4-C23713B259AC",
+  "independent_static_review": "no important findings"
+}

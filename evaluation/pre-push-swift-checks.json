@@ -1,0 +1,51 @@
+{
+  "scope": "existing automated Swift checks before initial iOS source push",
+  "suites": [
+    {
+      "suite": "models",
+      "status": "passed",
+      "output": "PASS: validation, pause/resume, completion, reset, history encoding\nPASS: catalog filters, search, missing regions, favorites, ordering, bundled data"
+    },
+    {
+      "suite": "breathing",
+      "status": "passed",
+      "output": "PASS: real-time breathing, smooth bounded phase, pause/resume/completion/reset and old history compatibility"
+    },
+    {
+      "suite": "film-session",
+      "status": "passed",
+      "output": "PASS: film session reset, retained region/favorites, stable exploration, new batch, search and small catalogs"
+    },
+    {
+      "suite": "desk",
+      "status": "passed",
+      "output": "PASS: desk save/restore, invalid positions, unique IDs, snap distance\nPASS: scene and 12 tray items fit one viewport; drag coordinates round trip\nPASS: visible object bottoms align with shelves/table; pen scale is proportional"
+    },
+    {
+      "suite": "scenes",
+      "status": "passed",
+      "output": "PASS: 3 scenes, independent persistence, empty reset, invalid-save rejection, all targets/tray rows, flower bench and caf\u00e9 support/depth"
+    },
+    {
+      "suite": "stickers",
+      "status": "passed",
+      "output": "PASS: 22 movable items, empty reset state, case layering, target bounds, persistence and 4 tray rows fit screen\nPASS: all four shell rectangles inside perspective compartments; old shell positions migrate"
+    },
+    {
+      "suite": "shelves",
+      "status": "passed",
+      "output": "PASS: 18 visible vessel/foot checks contact measured shelf planes, including all three terracotta pots and plant pots rather than hanging leaves"
+    },
+    {
+      "suite": "music-policy",
+      "status": "passed",
+      "output": "PASS: all 16 playback lifecycle states and three unique scene music tracks"
+    },
+    {
+      "suite": "music-decode",
+      "status": "passed",
+      "output": "PASS: AVFoundation decoded MusicSeaside, 38.40 seconds stereo\nPASS: AVFoundation decoded MusicFlowerShop, 36.92 seconds stereo\nPASS: AVFoundation decoded MusicCafe, 38.40 seconds stereo"
+    }
+  ],
+  "phone_acceptance": "user reported captures complete; media not yet reviewed"
+}

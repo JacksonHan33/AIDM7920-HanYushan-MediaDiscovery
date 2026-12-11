@@ -1,0 +1,52 @@
+{
+  "source": "data/pilot/tmdb_market_200.json",
+  "retrieved_records": 189,
+  "unique_titles": 189,
+  "duplicate_records": 0,
+  "genre_counts_multi_label": {
+    "878": 56,
+    "28": 72,
+    "12": 83,
+    "27": 18,
+    "53": 45,
+    "35": 48,
+    "18": 41,
+    "16": 41,
+    "10751": 40,
+    "10749": 15,
+    "14": 43,
+    "9648": 13,
+    "80": 24,
+    "10402": 5,
+    "36": 8,
+    "10752": 5
+  },
+  "regional_coverage": {
+    "GB": {
+      "titles_with_provider": 188,
+      "titles_total": 189,
+      "proportion": 0.9947089947089947
+    },
+    "HK": {
+      "titles_with_provider": 168,
+      "titles_total": 189,
+      "proportion": 0.8888888888888888
+    },
+    "JP": {
+      "titles_with_provider": 164,
+      "titles_total": 189,
+      "proportion": 0.8677248677248677
+    },
+    "US": {
+      "titles_with_provider": 188,
+      "titles_total": 189,
+      "proportion": 0.9947089947089947
+    }
+  },
+  "limitations": [
+    "Archived convenience sample, not global market share",
+    "Missing providers do not establish unavailability",
+    "Genre is not a validated mood/therapeutic label",
+    "No population inference or significance test is warranted for this descriptive catalog audit"
+  ]
+}
