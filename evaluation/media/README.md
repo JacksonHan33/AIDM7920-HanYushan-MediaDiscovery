@@ -16,4 +16,8 @@ Video inspection: software decoding succeeded. Twelve frames sampled at approxim
 
 Audio: the video has one audio track, but full decoding to mono 8kHz PCM produced 1,060,000 zero-valued samples. Treat it as a **silent interface demonstration**. The student separately confirmed that BGM is audible in the running phone app. Record that as user-reported listening evidence, not as sound captured by this video.
 
-`raw/` is ignored by Git and must not be force-added. A public demo cut with personal information removed can be prepared separately if needed. Automated checks and developer/student use are not evidence of clinical effectiveness or a multi-participant user study.
+`raw/` is ignored by Git and must not be force-added. The public excerpt documented below excludes the personal segments. Automated checks and developer/student use are not evidence of clinical effectiveness or a multi-participant user study.
+
+## Public demonstration excerpt
+
+`Mood-Harbour-Demo.mp4` is a 90-second silent contiguous excerpt of the real supplied recording (original 36–126s), resized to 590×1278 at 30 fps. Personal check-in/history screens at both ends are excluded; no replacement interaction, artificial sound or speed change is added. `demo-manifest.json` records the exact interval/hash. It shows film filters/favorites/details, the source-page transition and seaside placement, ending before the personal-history page. BGM is user-confirmed separately, not audible in this clip.

@@ -1,0 +1,13 @@
+{
+  "pdf_pages": 6,
+  "pdf_bookmarks": 6,
+  "matching_report": true,
+  "delivery_checksums_verified": true,
+  "bundle_integrity_verified": true,
+  "demo_hash_verified": true,
+  "broken_local_links": [],
+  "native_source": "af372b7e8ae78e1a71b6d358b6e1569b96d411be",
+  "visual_review": "All six rendered pages reviewed; screenshots embedded proportionally; no clipping/overflow found",
+  "release_status": "Prepared notes; not published",
+  "moodle_status": "No submission receipt"
+}

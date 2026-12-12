@@ -1,111 +1,57 @@
-# AIDM7920-HanYushan-MediaDiscovery
+# AIDM7920 — Mood Harbour
 
-> COMM7660 / AIDM7920 Individual Project — From Media Evidence to a Working Media Product Prototype
->
-> Student PM: **Han Yushan** (GitHub: [@JacksonHan33](https://github.com/JacksonHan33))
-> Instructor: **Professor Charles Feng** (GitHub: [@fffchaobu](https://github.com/fffchaobu))
+Han Yushan · [JacksonHan33](https://github.com/JacksonHan33) · Instructor: Professor Charles Feng ([fffchaobu](https://github.com/fffchaobu)).
 
-This repository holds the complete evidence for the COMM7660 / AIDM7920 individual project. Phase 1 ends on **October 19, 2026**; Phase 2 ends on **November 19, 2026**. Each phase is also submitted as a short report via Moodle.
+Mood Harbour is a native SwiftUI iPhone prototype combining media discovery with optional everyday relaxation activities. It is the current Phase 2 product for AIDM7920. The four tabs are **今日 (Today)**, **影视 (Films)**, **放松 (Relax)** and **记录 (History)**. It is a working student prototype, with no external native-app user trial or demonstrated clinical, stress-relief or profit outcomes.
 
----
+**Final deadline: December 12, 2026, 14:00 Asia/Hong_Kong (UTC+8).** This user-confirmed correction supersedes the earlier 12:00 time and November 19 plan. The student reports no new requirements. The retained working plan guides this handoff; the original instructor brief has not been independently located.
 
-## Media product (working direction)
+## Start here
 
-- **Direction**: Cross-platform video discovery — a small Web app that helps global video-platform users pick something to watch given their available time and current mood, drawing on a cross-platform availability layer (JustWatch).
-- **Two competing concepts compared in Phase 1** (within-subjects design, 30 paired participants):
-  - **VibePick** — conversational AI recommendation (chat-style input, AI-written rationale).
-  - **MoodFlix** — structured filter recommendation (time-bucket + mood + genre + platform chips, transparent match scoring).
-- **Intended audience**: video-platform users aged 15–55 globally who actively stream on Netflix, Disney+, Prime Video, Apple TV+, HBO Max, Hulu, and YouTube.
-- **Product name**: finalized at the end of Phase 1 based on the within-subjects pilot.
+| Item | Review path |
+|---|---|
+| Run and inspect the native prototype | [Reviewer guide](docs/reviewer-guide.md) · [Xcode project](product/ios/MoodCheck.xcodeproj) |
+| Final report | [Final report PDF](docs/AIDM7920-HanYushan-Phase2-Report.pdf) · [Editable source](docs/Phase2-report.md) |
+| Latest descriptive statistics | [Catalog evidence PDF](analysis/phase2_catalog/Mood-Harbour-Catalog-Evidence.pdf) |
+| Data and coding | [Workbook](analysis/phase2_catalog/Mood-Harbour-Catalog-Codebook.xlsx) · [45-variable codebook CSV](analysis/phase2_catalog/codebook.csv) · [Reproduction notes](analysis/phase2_catalog/README.md) |
+| Evidence behind the features | [Design rationale](docs/phase2-evidence-to-features.md) · [Literature checks](docs/phase2-literature-verification.md) |
+| Actual phone evidence | [Eight public screenshots](evaluation/media/screenshots/) · [Capture provenance and limits](evaluation/media/README.md) |
+| Submission files | [Report, supporting ZIP and SHA-256 manifest](delivery/) |
+| Submission gates | [Submission checklist](docs/submission-checklist.md) |
 
----
+## What the prototype does
 
-## Submission deadlines
+- **Today:** local mood/stress check-in, a one-minute breathing activity and feedback; optional, user-initiated, read-only Apple Health access.
+- **Films:** 1,500 bundled film records, title search, filters, favorites and external source/watch links. Discovery order remains stable within a session; actual background/cold launch resets transient exploration, while region and favorites persist. “换一批” keeps the active filters; explicit title searches retain rating order.
+- **Relax:** three independently saved decorating scenes: seaside desk, flower shop and café, with optional background music.
+- **History:** locally saved activity and self-report records.
 
-| Phase | Deadline | Channels |
-|---|---|---|
-| Phase 1 (Media Analytics + Concept Choice) | **October 19, 2026** | GitHub (this repo, tag `phase1-analytics`) + Moodle (short report, identical to Release attachment) |
-| Phase 2 (MVP + CI/CD) | **November 19, 2026** | GitHub (this repo, tags `v0.1-working` and `v0.2-submission`) + Moodle (short report, identical to Release attachment) |
+The metadata catalog works offline without an API key; posters and external links need connectivity. Provider records are historical and incomplete: missing records do not establish unavailability. Health data and personal records remain on the device. There is no TestFlight or App Store delivery.
 
-Both phase deliverables are submitted **twice** — once to GitHub (complete evidence) and once to Moodle (short report). The Moodle report and the matching GitHub Release attachment are **byte-identical**.
+## Run from source
 
----
+On a Mac with full Xcode 26.3 and the iOS 26.2 SDK available:
 
-## Collaborator
-
-- **Instructor**: Professor Charles Feng — GitHub username `fffchaobu`
-- **Repository invitation**: sent at the start of Phase 1 (see `docs/collaborator-invite-status.md` for the screenshot record and current status).
-- **Access policy**: instructor access is retained through the end of Phase 2 and any post-grading review period. Do not remove or downgrade the collaborator.
-
----
-
-## Repository structure
-
-```
-README.md                     — this file
-docs/                         — plans, decision memos, references
-  AIDM7920-HanYushan-WorkPlan-Phase1-2.docx   — Phase 1 working plan (600–800 words, all 9 PDF items)
-  decision-memo.md            — Phase 1 → Phase 2 concept choice (filled at end of Phase 1)
-  findings.md                 — Phase 1 principal findings (filled at end of Phase 1)
-  references.md               — source citations with full bibliographic detail
-  collaborator-invite-status.md — record of fffchaobu invitation
-data/                         — raw + cleaned data, codebook, source manifest
-analysis/                     — executable scripts (with seed), full results, ≥3 figures
-  scripts/                    — Python / R analysis scripts
-  figures/                    — output figures (PNG / SVG)
-  results/                    — CSV / JSON output tables
-evaluation/                   — pilot records, user evidence, AI-use logs
-product/                      — MVP source, ranking / prompt logic, UI components
-tests/                        — automated checks, Playwright scripts
-.github/workflows/            — CI/CD: Actions configuration, Playwright runs, deploy
+```sh
+git clone https://github.com/JacksonHan33/AIDM7920-HanYushan-MediaDiscovery.git
+cd AIDM7920-HanYushan-MediaDiscovery
+open product/ios/MoodCheck.xcodeproj
 ```
 
-Filled-in content under each folder is added as Phase 1 and Phase 2 progress. The PDF Table 8 maps directly to this layout.
+Select the **MoodCheck** scheme, an iPhone simulator running iOS 26.2 or later, then **Product → Run** (⌘R). For a physical iPhone, select your own authorized Team under **MoodCheck target → Signing & Capabilities**, configure signing and connect a supported device. No signing credentials are supplied. See the [reviewer guide](docs/reviewer-guide.md) for checks and build commands.
 
----
+## Verification and delivery status
 
-## Phase 1 route (toward Oct 19)
+Latest verified successful CI: [run 48927655599](https://github.com/JacksonHan33/AIDM7920-HanYushan-MediaDiscovery/actions/runs/48927655599), source commit [`af372b7e8ae78e1a71b6d358b6e1569b96d411be`](https://github.com/JacksonHan33/AIDM7920-HanYushan-MediaDiscovery/commit/af372b7e8ae78e1a71b6d358b6e1569b96d411be): **9 Python tests, 9 Swift suites and an unsigned iOS Release build**. This evidence applies to that revision, not automatically to later changes. Earlier successful run [48829872329](https://github.com/JacksonHan33/AIDM7920-HanYushan-MediaDiscovery/actions/runs/48829872329) ran 5 Python tests and 9 Swift suites.
 
-1. Working plan: see `docs/AIDM7920-HanYushan-WorkPlan-Phase1-2.docx`.
-2. Pilot data: 10–20 records validating JustWatch API + time-bucket taxonomy (logged in `data/pilot/`).
-3. Frozen analysis plan: pre-registered outcomes and covariates (in `docs/analysis-plan.md`).
-4. Data collection: 30 paired participants, within-subjects, counterbalanced order.
-5. Analysis: paired comparison (paired t + linear mixed-effects + Wilcoxon signed-rank).
-6. Decision: VibePick vs MoodFlix → chosen for Phase 2 MVP, written up in `docs/decision-memo.md`.
-7. Release: tag `phase1-analytics` on the final commit; attach the identical Moodle PDF report.
+The [workflow](.github/workflows/mood-harbour-ci.yml) supplies logs and unsigned build evidence through Actions artifacts (30-day retention). The unsigned `.app` ZIP is **not installable on an iPhone**. Source plus Xcode is the reviewer execution route. Automated model/resource checks do not establish complete UI acceptance or effectiveness.
 
----
+The eight reviewed public screenshots exclude personal Health/mood records. Raw personal captures are ignored and must not be force-added. The supplied recording is silent and remains private. The [90-second public demo](evaluation/media/Mood-Harbour-Demo.mp4) is a reviewed, privacy-minimized excerpt of real phone operation, with no audio stream. Music audibility is student-reported, not demonstrated by the silent recording.
 
-## Phase 2 route (toward Nov 19)
+Instructor `fffchaobu` has verified **WRITE** access; retain that access. The two planned numbered releases (`v0.1-working`, `v0.2-submission`) and Moodle upload remain pending.
 
-1. Build: implement the chosen variant in `product/`.
-2. Test: Playwright end-to-end in `tests/`; CI in `.github/workflows/`.
-3. Deploy: GitHub Pages (static browser product); deploy logs preserved in `evaluation/`.
-4. User evidence: PostHog (or approved local event export) → `evaluation/`.
-5. Two numbered GitHub Releases: `v0.1-working` (working prototype) and `v0.2-submission` (assessed build). Phase 1's `phase1-analytics` tag is preserved unchanged.
+## Historical Phase 1 evidence
 
----
+The preserved [phase1-analytics tag](https://github.com/JacksonHan33/AIDM7920-HanYushan-MediaDiscovery/tree/phase1-analytics), [Phase 1 report](docs/Phase1-report.md) and HTML prototypes [VibePick](product/vibepick.html) / [MoodFlix](product/moodflix.html) document the earlier browser-based comparison. These HTML prototypes are historical artifacts, not the native Mood Harbour app.
 
-## Reproducibility
-
-- **Python**: 3.11+
-- **Required packages**: see `requirements.txt` (added at the start of Phase 1 analysis).
-- **Rerun**: every analysis script is deterministic with a fixed seed; rerunning `analysis/scripts/main.py` reproduces all figures and headline numbers.
-- **Software versions**: pinned in `requirements.txt` and recorded in `docs/analysis-environment.md`.
-
-## Access requirements
-
-- **JustWatch API**: cross-platform availability metadata. Subject to JustWatch's terms.
-- **Survey platform**: Prolific, university mailing lists, or social-media channels (no login-protected third-party data stored in the repo).
-- **GitHub Actions**: included for private repositories within GitHub's free tier limits.
-- **No restricted content** is stored in this repository (no participant-identifiable records, no DRM media, no paywalled datasets).
-
----
-
-## Working agreement
-
-- **PM**: Han Yushan (the student) — owns scope, decision, and release.
-- **Instructor feedback**: informs the work; it does not replace the PM's verification or release decision.
-- **Issues and pull requests** are used to record decisions, agent-output reviews, and instructor feedback.
-- **Commit volume is not evidence of quality**; rationale and checks are.
-
+Phase 1 contains 31 response rows; the original analysis retained 28. The [reuse audit](analysis/phase2_catalog/phase1-reuse.json) identifies six same-name prototype-label rows (five among the retained 28); exploratory label-consistent sensitivities use 23/25 rows. Recruitment, exposure and unique participant identity are not independently verified by that audit. These results inform design choices and do not validate the native app or its relaxation activities.

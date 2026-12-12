@@ -1,0 +1,21 @@
+{
+  "original_file": "local ignored original recording; not republished",
+  "original_duration_seconds": 132.50166666666667,
+  "source_interval_seconds": [
+    36,
+    126
+  ],
+  "output_file": "Mood-Harbour-Demo.mp4",
+  "output_duration_seconds": 90,
+  "width": 590,
+  "height": 1278,
+  "fps": 30,
+  "has_audio": false,
+  "edits": "Contiguous excerpt, resized to half source width, encoded H264 at30fps; no speed change, synthetic events or added music",
+  "reason": "Exclude personal check-in/history screens at beginning/end; actual film browsing and decorating remain",
+  "source_pts_offset_seconds": 36,
+  "visual_review": "Offline source contact sheet,12 sparse original frames,24-frame candidate review (identified and removed final history page), Video Understanding9 frames across final90s",
+  "sha256": "c9c36b7c00996f30965173a92836417c7952c5e4cec311573f5653a23d4e6bbe",
+  "music_evidence": "Original audio PCM was silent; student separately confirmed audible in-app BGM; this public clip does not prove sound playback",
+  "claim_boundary": "Demonstration of visible operations, not exhaustive UI-test coverage or a therapeutic outcome"
+}

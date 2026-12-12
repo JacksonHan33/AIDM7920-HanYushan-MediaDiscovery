@@ -1,0 +1,29 @@
+{
+  "course": "AIDM7920",
+  "student": "Han Yushan",
+  "deadline_hong_kong": "2026-12-12T14:00:00+08:00",
+  "status": "Prepared for student review; not a Release or Moodle receipt",
+  "verified_native_source_commit": "af372b7e8ae78e1a71b6d358b6e1569b96d411be",
+  "verified_ci_run": 48927655599,
+  "canonical_report": "docs/AIDM7920-HanYushan-Phase2-Report.pdf",
+  "canonical_report_sha256": "c1c2efa660c9b411d4981a9bf5a19a5b2549a76080b9d3161c02691ed1f62fc5",
+  "files": [
+    {
+      "name": "AIDM7920-HanYushan-Phase2-Report.pdf",
+      "bytes": 1382283,
+      "sha256": "c1c2efa660c9b411d4981a9bf5a19a5b2549a76080b9d3161c02691ed1f62fc5",
+      "role": "Main report candidate"
+    },
+    {
+      "name": "Mood-Harbour-Supporting-Evidence.zip",
+      "bytes": 39840794,
+      "sha256": "164acb35e0234411484e49eda3a452a2f3b870254037febd2d8c2ae6b32411dc",
+      "role": "Supporting evidence; upload if accepted by Moodle"
+    }
+  ],
+  "not_claimed": [
+    "Teacher upload-field requirements independently verified",
+    "GitHub Releases published",
+    "Moodle final submission received"
+  ]
+}
