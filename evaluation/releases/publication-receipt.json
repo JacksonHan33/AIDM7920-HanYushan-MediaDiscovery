@@ -1,0 +1,107 @@
+{
+  "repository": "JacksonHan33/AIDM7920-HanYushan-MediaDiscovery",
+  "material_commit": "431db53dbad0afb667c8eb963b6cc0fd98564973",
+  "releases": [
+    {
+      "tag": "v0.1-working",
+      "source_commit": "af372b7e8ae78e1a71b6d358b6e1569b96d411be",
+      "id": 479389112,
+      "url": "https://github.com/JacksonHan33/AIDM7920-HanYushan-MediaDiscovery/releases/tag/v0.1-working",
+      "published_at": "2026-12-12T10:49:39Z",
+      "assets": [
+        {
+          "name": "AIDM7920-HanYushan-Phase2-Moodle-Report.pdf",
+          "bytes": 128662,
+          "sha256": "1cf7c3751eeb28abdf72a9788fd080166995fa933a6c9ecdabb915f067600317",
+          "downloaded_sha256": "1cf7c3751eeb28abdf72a9788fd080166995fa933a6c9ecdabb915f067600317",
+          "download_url": "https://github.com/JacksonHan33/AIDM7920-HanYushan-MediaDiscovery/releases/download/v0.1-working/AIDM7920-HanYushan-Phase2-Moodle-Report.pdf",
+          "verified": true
+        },
+        {
+          "name": "SHA256SUMS.txt",
+          "bytes": 213,
+          "sha256": "a92f02de74109b28e19a9cf3ce2cf614888e425e8af8122bba41e08fad322580",
+          "downloaded_sha256": "a92f02de74109b28e19a9cf3ce2cf614888e425e8af8122bba41e08fad322580",
+          "download_url": "https://github.com/JacksonHan33/AIDM7920-HanYushan-MediaDiscovery/releases/download/v0.1-working/SHA256SUMS.txt",
+          "verified": true
+        },
+        {
+          "name": "submission-manifest.json",
+          "bytes": 2169,
+          "sha256": "e9f5371649285fe4c87cc61da2d37b44d59e2b2a26a87054788e1aa04c6e269f",
+          "downloaded_sha256": "e9f5371649285fe4c87cc61da2d37b44d59e2b2a26a87054788e1aa04c6e269f",
+          "download_url": "https://github.com/JacksonHan33/AIDM7920-HanYushan-MediaDiscovery/releases/download/v0.1-working/submission-manifest.json",
+          "verified": true
+        }
+      ],
+      "tag_target_verified": true
+    },
+    {
+      "tag": "v0.2-submission",
+      "source_commit": "541de2bcd184a130bcfb13c2b11e5b6b5df608fa",
+      "id": 479389170,
+      "url": "https://github.com/JacksonHan33/AIDM7920-HanYushan-MediaDiscovery/releases/tag/v0.2-submission",
+      "published_at": "2026-12-12T10:49:44Z",
+      "assets": [
+        {
+          "name": "AIDM7920-HanYushan-Phase2-Moodle-Report.pdf",
+          "bytes": 128662,
+          "sha256": "1cf7c3751eeb28abdf72a9788fd080166995fa933a6c9ecdabb915f067600317",
+          "downloaded_sha256": "1cf7c3751eeb28abdf72a9788fd080166995fa933a6c9ecdabb915f067600317",
+          "download_url": "https://github.com/JacksonHan33/AIDM7920-HanYushan-MediaDiscovery/releases/download/v0.2-submission/AIDM7920-HanYushan-Phase2-Moodle-Report.pdf",
+          "verified": true
+        },
+        {
+          "name": "Mood-Harbour-Supporting-Evidence.zip",
+          "bytes": 55651287,
+          "sha256": "a25b840d5e10cabfd34ec6abfb9b7c12f5540875dad261db116ba58714c8debe",
+          "downloaded_sha256": "a25b840d5e10cabfd34ec6abfb9b7c12f5540875dad261db116ba58714c8debe",
+          "download_url": "https://github.com/JacksonHan33/AIDM7920-HanYushan-MediaDiscovery/releases/download/v0.2-submission/Mood-Harbour-Supporting-Evidence.zip",
+          "verified": true
+        },
+        {
+          "name": "SHA256SUMS.txt",
+          "bytes": 213,
+          "sha256": "a92f02de74109b28e19a9cf3ce2cf614888e425e8af8122bba41e08fad322580",
+          "downloaded_sha256": "a92f02de74109b28e19a9cf3ce2cf614888e425e8af8122bba41e08fad322580",
+          "download_url": "https://github.com/JacksonHan33/AIDM7920-HanYushan-MediaDiscovery/releases/download/v0.2-submission/SHA256SUMS.txt",
+          "verified": true
+        },
+        {
+          "name": "submission-manifest.json",
+          "bytes": 2169,
+          "sha256": "e9f5371649285fe4c87cc61da2d37b44d59e2b2a26a87054788e1aa04c6e269f",
+          "downloaded_sha256": "e9f5371649285fe4c87cc61da2d37b44d59e2b2a26a87054788e1aa04c6e269f",
+          "download_url": "https://github.com/JacksonHan33/AIDM7920-HanYushan-MediaDiscovery/releases/download/v0.2-submission/submission-manifest.json",
+          "verified": true
+        },
+        {
+          "name": "Mood-Harbour-English-8min.pptx",
+          "bytes": 14381019,
+          "sha256": "8ac47e211daac16e8cda459550d4f5a826a049f2a63702062566af297c479c76",
+          "downloaded_sha256": "8ac47e211daac16e8cda459550d4f5a826a049f2a63702062566af297c479c76",
+          "download_url": "https://github.com/JacksonHan33/AIDM7920-HanYushan-MediaDiscovery/releases/download/v0.2-submission/Mood-Harbour-English-8min.pptx",
+          "verified": true
+        },
+        {
+          "name": "Mood-Harbour-English-Script.txt",
+          "bytes": 7115,
+          "sha256": "a9afc940a20a252a1e212eba8d3a849f0b0bcdf0a9001d9be6eeaa07a7ae93d2",
+          "downloaded_sha256": "a9afc940a20a252a1e212eba8d3a849f0b0bcdf0a9001d9be6eeaa07a7ae93d2",
+          "download_url": "https://github.com/JacksonHan33/AIDM7920-HanYushan-MediaDiscovery/releases/download/v0.2-submission/Mood-Harbour-English-Script.txt",
+          "verified": true
+        },
+        {
+          "name": "Mood-Harbour-Demo.mp4",
+          "bytes": 6195923,
+          "sha256": "c9c36b7c00996f30965173a92836417c7952c5e4cec311573f5653a23d4e6bbe",
+          "downloaded_sha256": "c9c36b7c00996f30965173a92836417c7952c5e4cec311573f5653a23d4e6bbe",
+          "download_url": "https://github.com/JacksonHan33/AIDM7920-HanYushan-MediaDiscovery/releases/download/v0.2-submission/Mood-Harbour-Demo.mp4",
+          "verified": true
+        }
+      ],
+      "tag_target_verified": true
+    }
+  ],
+  "status": "published-and-download-verified"
+}

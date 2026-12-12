@@ -14,3 +14,4 @@ docs/skills-archive/*.csv whitespace=cr-at-eol
 evaluation/pilot-review/*.csv whitespace=cr-at-eol
 evaluation/pilot-kit/*.csv whitespace=cr-at-eol
 evaluation/provider-visibility/retest-feedback.csv whitespace=cr-at-eol
+evaluation/releases/*.log -whitespace

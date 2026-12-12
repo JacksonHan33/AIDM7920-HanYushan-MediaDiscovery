@@ -18,8 +18,8 @@ The student authorized completing restoration, integration, two numbered Release
 
 ## Publication and final submission
 
-- [ ] Two numbered Releases published; see actual receipt for tag targets and timestamps.
-- [ ] All Release downloads match local attachment hashes; publisher records exact comparisons.
+- [x] Two numbered Releases published on12December2026; actual receipt verifies tag targets and timestamps.
+- [x] All10Release asset downloads matched local hashes; the identical final PDF is attached to both source Releases.
 - [ ] Student records the8-minute individual presentation.
 - [ ] Student uploads only the final short-report PDF to the correct Moodle entry, final-submits and verifies the receipt. No Moodle upload/receipt is claimed here.
 
