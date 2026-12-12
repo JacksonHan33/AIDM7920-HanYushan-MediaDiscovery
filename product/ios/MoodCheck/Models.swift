@@ -57,10 +57,8 @@ struct FilmFilter {
 
     /// Reset sheet preferences without silently moving the viewing region or clearing the title search.
     mutating func resetPreferences() {
-        let savedRegion = region
         let savedQuery = query
         self = FilmFilter()
-        region = savedRegion
         query = savedQuery
     }
 
