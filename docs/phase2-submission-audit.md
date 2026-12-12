@@ -1,6 +1,6 @@
 # AIDM7920 · Mood Harbour 最终提交检查
 
-核查日期：2026-12-11。学生 HanYushan 最新确认最终截止为 **2026-12-12 14:00（香港时间）**，覆盖此前12:00及旧计划11月日期。建议13:15前完成上传与回读，预留检查缓冲。
+核查日期：2026-12-11。学生 HanYushan 确认最终截止为 **2026-12-12 12:00（香港时间）**，覆盖旧计划的 11 月日期。建议 12 月 12 日 10:30 前完成上传与回读，预留故障缓冲。
 
 ## 核查依据与边界
 
@@ -38,7 +38,7 @@
 2. 将本地成果整理进入GitHub，补自动检查并实际运行；保留一份可复现工作版本。
 3. 并行准备现有数据的统计/编码表与最终报告素材；整理真实使用反馈，不再招大规模新问卷。
 4. 录演示、补README/自评/来源、制作最终报告与Release。
-5. 回读仓库和提交附件；按最新14:00截止执行，建议13:15前完成上传。
+5. 明早回读仓库和提交附件，10:30前完成Moodle提交，最迟截止12:00。
 
 ## 可以延后且应如实写入限制
 
@@ -61,7 +61,3 @@ The tables above describe the original audit snapshot, not the latest repository
 CI and unsigned build-artifact delivery are now implemented and actually passed on GitHub: run48829872329, verified source f525d007eff521eaa64d8cd2957faa9d8c1f6b15, five Python tests, nine Swift suites,1,500-title/resource checks, unsigned Release build and45,347,979-byte artifact upload. The first ARM runner-capacity failure and the Intel correction remain documented. See `docs/ci-delivery.md` and `evaluation/ci-attempts.json`.
 
 Remaining submission work: current1,500-title statistics/codebook/evidence-to-feature narrative, Phase2 report/README/references/AI-use/self-evaluation, reviewer access, numbered Releases and matching final submission attachments. No release, App Store deployment or Moodle submission is implied by CI success.
-
-## Final integration update — 2026-12-12
-
-The final six-page report,90-second privacy-minimized demonstration, reviewer guide and supporting delivery package are now prepared for student review. The current catalog audit/workbook/codebook are complete. Latest verified CI is run48927655599 for af372b7, with9Python tests and9Swift suites; the prior progress statements above are historical. The student confirms no new assignment requirements; the original instructor brief has not been independently located. Numbered Releases and Moodle final submission remain pending and must be read from the current submission checklist.

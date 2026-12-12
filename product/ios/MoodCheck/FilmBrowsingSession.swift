@@ -6,11 +6,6 @@ struct FilmBrowsingSession {
     var limit = 5
     private var orderedIDs: [Int] = []
 
-    mutating func selectRegion(_ region: String) {
-        filter.region = FilmProviderSummary.normalizedRegion(region)
-        limit = 5
-    }
-
     mutating func refresh(_ catalog: [Film], avoiding previousIDs: [Int], resetFilters: Bool) {
         var generator = SystemRandomNumberGenerator()
         refresh(catalog, avoiding: previousIDs, resetFilters: resetFilters, using: &generator)

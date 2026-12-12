@@ -32,7 +32,3 @@ Run48825445563 did not acquire an ARM hosted runner; GitHub cancelled the job af
 - Actual unsigned Release build log contains `BUILD SUCCEEDED` at2026-12-12 00:58:47 Hong Kong. The built bundle passed packaging validation.
 - Artifact16546864587 finalized and uploaded successfully:45,347,979 bytes. Open the run's **Artifacts** section to download the build evidence ZIP. Retention expires2027-01-10T16:58:52Z; retain any required submission copy before expiration.
 - Report-only follow-up commits may use `[skip ci]`; no app/workflow/test changes are made by those documentation commits. The successful run above identifies the exact verified build revision.
-
-## Latest analysis revision also verified
-
-Run[48927655599](https://github.com/JacksonHan33/AIDM7920-HanYushan-MediaDiscovery/actions/runs/48927655599) passed for sourceaf372b7e8ae78e1a71b6d358b6e1569b96d411be. The new catalog-audit rules bring Python tests to9; all9Swift suites, asset checks, unsignedRelease build and packaging/upload also succeeded. Artifact16596826676 is45,347,930bytes and expires2027-01-11T03:59:06Z. Its SHA256 digest is8199c0100d9257bf3fcb4e7ec307af33618bc0dde8770647e3f91d16c795b606. The older5-test run remains a historical verification record.

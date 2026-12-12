@@ -1,0 +1,48 @@
+name: Earlier working version restoration
+on:
+  push:
+    branches: ['codex/restoration-evidence-*']
+permissions:
+  contents: read
+jobs:
+  restore-and-review:
+    runs-on: macos-15-intel
+    timeout-minutes: 40
+    env:
+      DEVELOPER_DIR: /Applications/Xcode_26.3.app/Contents/Developer
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Verify restoration matches the earlier working source
+        run: |
+          mkdir -p build/restoration
+          git rev-parse HEAD | tee build/restoration/execution-commit.txt
+          git diff --exit-code af372b7e8ae78e1a71b6d358b6e1569b96d411be -- product/ios tests analysis scripts/ci/check_assets.py scripts/ci/run_swift_checks.py
+          echo af372b7e8ae78e1a71b6d358b6e1569b96d411be > build/restoration/restored-source.txt
+      - name: Install existing check dependencies
+        run: python3 -m pip install -r scripts/ci/requirements.txt
+      - name: Exercise restored Python and Swift core contracts
+        run: |
+          set -o pipefail
+          python3 -m unittest discover -s tests -p 'test_*.py' -v 2>&1 | tee build/restoration/python.log
+          python3 scripts/ci/run_swift_checks.py --output build/restoration/swift
+          python3 scripts/ci/check_assets.py --output build/restoration/assets.json
+      - name: Build, install and launch the restored native App
+        run: python3 scripts/ci/deploy_simulator_review.py
+      - name: Save restoration evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: earlier-version-restoration-${{ github.sha }}
+          path: |
+            build/restoration/
+            build/simulator-review/deployment.json
+            build/simulator-review/review-launch.png
+            build/simulator-review/MoodHarbour-simulator-app.zip
+          if-no-files-found: error
+          retention-days: 30
