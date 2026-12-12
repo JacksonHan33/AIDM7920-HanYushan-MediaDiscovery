@@ -14,6 +14,7 @@ CASES = [
     ('breathing', 'tests/swift/ui_flow_checks.swift', ['Models.swift', 'BreathingTimeline.swift'], []),
     ('film-session', 'tests/swift/film_session_checks.swift', ['Models.swift', 'FilmBrowsingSession.swift'], []),
     ('provider-visibility', 'tests/swift/provider_visibility_checks.swift', ['Models.swift', 'FilmBrowsingSession.swift'], []),
+    ('film-result-counts', 'tests/swift/film_result_counts_checks.swift', ['Models.swift'], []),
     ('desk', 'tests/desk/main.swift', ['DeskGame.swift'], []),
     ('scenes', 'tests/desk/scene_checks.swift', SCENE, []),
     ('stickers', 'tests/desk/sticker_checks.swift', SCENE, []),

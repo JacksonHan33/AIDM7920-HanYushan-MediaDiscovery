@@ -31,15 +31,22 @@ struct FilmLibraryView: View {
 
     var body: some View {
         let matches = results
+        let counts = FilmResultSummary(catalog: films, filter: session.filter, favorites: favorites)
         ScrollView {
             LazyVStack(alignment: .leading, spacing: 16) {
                 introduction
                 regionSelector
                 quickFilters
-                HStack(alignment: .firstTextBaseline) {
-                    Text("找到 \(matches.count) 部").font(.headline)
-                        .accessibilityLabel("找到 \(matches.count) 部影片")
-                    Spacer()
+                HStack(alignment: .top, spacing: 12) {
+                    VStack(alignment: .leading, spacing: 6) {
+                        Text(counts.primaryText).font(.headline)
+                            .fixedSize(horizontal: false, vertical: true)
+                        Text(counts.secondaryText).font(.subheadline)
+                            .foregroundStyle(HarbourTheme.secondary)
+                            .fixedSize(horizontal: false, vertical: true)
+                    }
+                    .accessibilityElement(children: .combine)
+                    Spacer(minLength: 0)
                     if session.filter.query.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty && matches.count > 5 {
                         Button {
                             session.refresh(films, avoiding: firstBatchIDs, resetFilters: false)
@@ -316,14 +323,12 @@ private struct HarbourFilmFilters: View {
                 }
                 .listRowBackground(HarbourTheme.card)
                 Section {
-                    Button("重置筛选草稿") {
-                        let query = draft.query
-                        draft = FilmFilter()
-                        draft.query = query
+                    Button("重置筛选（保留地区）") {
+                        draft.resetPreferences()
                     }
                     .foregroundStyle(HarbourTheme.accent)
                 } footer: {
-                    Text("点击“应用”后才会更新结果；取消或下滑关闭会放弃本次修改。")
+                    Text("重置会保留观看地区和片名搜索。点击“应用”后才会更新结果；取消或下滑关闭会放弃本次修改。")
                         .foregroundStyle(HarbourTheme.secondary)
                 }
                 .listRowBackground(HarbourTheme.softBlue)

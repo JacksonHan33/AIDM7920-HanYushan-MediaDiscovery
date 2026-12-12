@@ -54,6 +54,16 @@ struct FilmFilter {
     var excludeIntense = false
     var availableOnly = false
     var favoritesOnly = false
+
+    /// Reset sheet preferences without silently moving the viewing region or clearing the title search.
+    mutating func resetPreferences() {
+        let savedRegion = region
+        let savedQuery = query
+        self = FilmFilter()
+        region = savedRegion
+        query = savedQuery
+    }
+
     func apply(_ films: [Film], favorites: Set<Int> = []) -> [Film] {
         films.filter { film in
             (genre == nil || film.genres.contains(genre!)) &&
@@ -65,6 +75,41 @@ struct FilmFilter {
         }.sorted { $0.rating == $1.rating ? $0.id < $1.id : $0.rating > $1.rating }
     }
 }
+
+/// Separates matching metadata titles from selected-region archived provider records.
+struct FilmResultSummary {
+    let matchingCount: Int
+    let regionalRecordCount: Int
+    let visibleCount: Int
+    let regionName: String
+    private let recordsOnly: Bool
+
+    init(catalog: [Film], filter: FilmFilter, favorites: Set<Int>) {
+        var otherFilters = filter
+        otherFilters.availableOnly = false
+        let matching = otherFilters.apply(catalog, favorites: favorites)
+        matchingCount = matching.count
+        regionalRecordCount = matching.filter {
+            FilmProviderSummary(film: $0, region: filter.region).hasRecords
+        }.count
+        recordsOnly = filter.availableOnly
+        visibleCount = recordsOnly ? regionalRecordCount : matchingCount
+        regionName = FilmProviderSummary.regionName(filter.region)
+    }
+
+    var primaryText: String {
+        recordsOnly
+            ? "\(regionName) · 有片源记录 \(regionalRecordCount.formatted()) 部"
+            : "匹配片库 \(matchingCount.formatted()) 部（含暂无记录）"
+    }
+
+    var secondaryText: String {
+        recordsOnly
+            ? "匹配片库 \(matchingCount.formatted()) 部；当前只显示有记录的影片。"
+            : "其中 \(regionName) 有片源记录 \(regionalRecordCount.formatted()) 部。"
+    }
+}
+
 struct CheckIn: Codable {
     var mood: Int
     var stress: Int

@@ -1,0 +1,9 @@
+{
+  "baseline_commit": "925b8967384ba0e20035ffaba4d0b52bc6020495",
+  "red_exit": 1,
+  "red_reason": "Baseline lacks separate count summary and region-preserving reset API",
+  "green": "passed",
+  "log_formatting": "trailing line whitespace removed only",
+  "claim_boundary": "Local contract evidence, not hosted blocked-defect CI or participant retest",
+  "green_exit": 0
+}
