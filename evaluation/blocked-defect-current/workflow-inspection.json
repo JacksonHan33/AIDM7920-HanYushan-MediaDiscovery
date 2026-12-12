@@ -1,0 +1,53 @@
+[
+  {
+    "command": [
+      "rg",
+      "--files",
+      "--hidden",
+      ".github/workflows"
+    ],
+    "shell_display": "rg --files --hidden .github/workflows",
+    "cwd": "/Users/apple/Documents/AIDM7920-HanYushan-MediaDiscovery",
+    "exit_code": 0,
+    "stdout": "workflow-inspection-1.stdout.txt",
+    "stderr": "workflow-inspection-1.stderr.txt"
+  },
+  {
+    "command": [
+      "nl",
+      "-ba",
+      ".github/workflows/mood-harbour-ci.yml"
+    ],
+    "shell_display": "nl -ba .github/workflows/mood-harbour-ci.yml",
+    "cwd": "/Users/apple/Documents/AIDM7920-HanYushan-MediaDiscovery",
+    "exit_code": 0,
+    "stdout": "workflow-inspection-2.stdout.txt",
+    "stderr": "workflow-inspection-2.stderr.txt"
+  },
+  {
+    "command": [
+      "rg",
+      "-n",
+      "film-result|film_result",
+      "scripts/ci/run_swift_checks.py"
+    ],
+    "shell_display": "rg -n 'film-result|film_result' scripts/ci/run_swift_checks.py",
+    "cwd": "/Users/apple/Documents/AIDM7920-HanYushan-MediaDiscovery",
+    "exit_code": 0,
+    "stdout": "workflow-inspection-3.stdout.txt",
+    "stderr": "workflow-inspection-3.stderr.txt"
+  },
+  {
+    "command": [
+      "rg",
+      "-n",
+      "archive|exportArchive|ExportOptions|testflight|TestFlight|app-store|App Store|fastlane|pilot|altool|notary|deploy|deployment|environment:|secrets\\.",
+      ".github/workflows"
+    ],
+    "shell_display": "rg -n 'archive|exportArchive|ExportOptions|testflight|TestFlight|app-store|App Store|fastlane|pilot|altool|notary|deploy|deployment|environment:|secrets\\.' .github/workflows",
+    "cwd": "/Users/apple/Documents/AIDM7920-HanYushan-MediaDiscovery",
+    "exit_code": 1,
+    "stdout": "workflow-inspection-4.stdout.txt",
+    "stderr": "workflow-inspection-4.stderr.txt"
+  }
+]

@@ -1,0 +1,20 @@
+{
+  "status": "passed",
+  "restored_app_source": "af372b7e8ae78e1a71b6d358b6e1569b96d411be",
+  "execution_commit": "fe7bd680cfb9c2eb79d48a167275296ef95addac",
+  "run_id": 48961797193,
+  "job_id": 150592466750,
+  "source_comparison": "git diff --exit-code against earlier source passed for product/ios, tests, analysis and existing CI check scripts",
+  "python_tests": 9,
+  "swift_suites": 9,
+  "source_assets": "passed",
+  "native_build_install_launch_and_process_check": "passed",
+  "screenshot_saved": true,
+  "artifact_id": 16612660213,
+  "artifact_size_bytes": 46903110,
+  "artifact_sha256": "be0be193d76195792e38d035128c67aff740b9601e688652b41aa0821061d427",
+  "artifact_expires_utc": "2027-01-11T10:33:07Z",
+  "original_checkout_unchanged": true,
+  "phone_or_participant_records_changed": false,
+  "scope": "Restored source/model/resource checks and actual simulator build/install/launch; not a participant UI journey test"
+}

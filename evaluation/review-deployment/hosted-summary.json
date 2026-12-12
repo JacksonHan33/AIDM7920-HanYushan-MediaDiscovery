@@ -1,0 +1,29 @@
+{
+  "branch": "codex/review-evidence-20261212",
+  "blocked": {
+    "commit": "59e669aceba3c3a4cbed9bab719ebfefed826775",
+    "run": 48958266140,
+    "job": 150581246798,
+    "compile": "success",
+    "contract": "failure",
+    "exit_code": 132,
+    "assertion": "reset preserves viewing region and title query",
+    "deployment": "skipped by needs dependency"
+  },
+  "restored": {
+    "commit": "2b1a695372bf6555cffea54ba48b91ed21d7cabd",
+    "run": 48958342778,
+    "contract_job": 150581488522,
+    "contract": "success",
+    "simulator_deployment": "success",
+    "simulator_job": 150581788175,
+    "simulator_artifact": 16611311244,
+    "artifact_size_bytes": 136879547,
+    "artifact_digest": "sha256:86d1c4b4ec280f4391c58524904a5e00b30e1e1febb2b5c80509303e49cbe74a",
+    "artifact_expires_utc": "2027-01-11T09:59:05Z",
+    "native_build_install_launch_and_screenshot_step": "success"
+  },
+  "main_merged": false,
+  "release_published": false,
+  "new_participant_round": false
+}

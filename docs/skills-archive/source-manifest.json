@@ -1,0 +1,267 @@
+{
+  "repository": "/Users/apple/Documents/AIDM7920-HanYushan-MediaDiscovery",
+  "repository_head_at_read": "541de2bcd184a130bcfb13c2b11e5b6b5df608fa",
+  "snapshot_on": "2026-12-12",
+  "sources": [
+    {
+      "path": ".github/workflows/mood-harbour-ci.yml",
+      "exists": true,
+      "sha256": "642cc9cf06ff5fb7c92ff64a9474c6d21c055a4cc0de15d3348adb459e7ce86e",
+      "bytes": 3247,
+      "snapshot_on": "2026-12-12"
+    },
+    {
+      "path": "analysis/phase2_catalog/README.md",
+      "exists": true,
+      "sha256": "90f8ed4fd2dcb9c8d68614a9aba6c2dd6e7f1a499627572c3a1458c55e9ed11d",
+      "bytes": 3635,
+      "snapshot_on": "2026-12-12"
+    },
+    {
+      "path": "analysis/phase2_catalog/audit.json",
+      "exists": true,
+      "sha256": "f7a270bd26de187d3d4adf2fe94aa704accf452accd78adde25151070dce3a1b",
+      "bytes": 10642,
+      "snapshot_on": "2026-12-12"
+    },
+    {
+      "path": "analysis/phase2_catalog/codebook.csv",
+      "exists": true,
+      "sha256": "5c407de2ed0310b501b6aa5dbdb76eddb5ecc39da436e14788f2016625e11325",
+      "bytes": 10886,
+      "snapshot_on": "2026-12-12"
+    },
+    {
+      "path": "analysis/phase2_catalog/phase1-reuse.json",
+      "exists": true,
+      "sha256": "5fc31c5e0213bd54258bc0955be8ffd0a129aee6c44aab155f80c2cefafcf43c",
+      "bytes": 8063,
+      "snapshot_on": "2026-12-12"
+    },
+    {
+      "path": "analysis/phase2_catalog/provenance.json",
+      "exists": true,
+      "sha256": "e87733e9428487e03094b7af171bb470ab3236f16f385dd8268f098ed006ae56",
+      "bytes": 7926,
+      "snapshot_on": "2026-12-12"
+    },
+    {
+      "path": "analysis/phase2_catalog/sources/references.json",
+      "exists": true,
+      "sha256": "2c750161a2831f4b68dc9675e5c4a91be00446524bcfd98a0fc5b00c8c4df1ba",
+      "bytes": 11676,
+      "snapshot_on": "2026-12-12"
+    },
+    {
+      "path": "analysis/phase2_catalog/verification.txt",
+      "exists": true,
+      "sha256": "767eea4b49c4147cfab6bbd9c72698e739f37a70bb6f4ae26985197fe19d904e",
+      "bytes": 355,
+      "snapshot_on": "2026-12-12"
+    },
+    {
+      "path": "analysis/scripts/audit_current_catalog.py",
+      "exists": true,
+      "sha256": "30212f9dbfa65e231c8a461b8597d021eaa9af67cead3d5c75b95179d51c7b55",
+      "bytes": 11338,
+      "snapshot_on": "2026-12-12"
+    },
+    {
+      "path": "analysis/scripts/audit_phase1_reuse.py",
+      "exists": true,
+      "sha256": "d4c2ad713c0572d94d090cf28247fb5270262fa024abbbc949ba092a3e5a4dc6",
+      "bytes": 11844,
+      "snapshot_on": "2026-12-12"
+    },
+    {
+      "path": "analysis/scripts/build_phase2_codebook.py",
+      "exists": true,
+      "sha256": "4c74d09c7f394e30821865b034d7b267abab7c2b73efb8fa3ee73c10d044d221",
+      "bytes": 10243,
+      "snapshot_on": "2026-12-12"
+    },
+    {
+      "path": "analysis/scripts/render_moodle_report.py",
+      "exists": true,
+      "sha256": "2153b1ab15ad03a1155a15311f2cf0d39a0457135638a9706fc13c4a7ba690e5",
+      "bytes": 6247,
+      "snapshot_on": "2026-12-12"
+    },
+    {
+      "path": "data-scripts/expand_catalog_v2.py",
+      "exists": true,
+      "sha256": "184597df1abee1f3d1c176520f264170f85eb8746c63f9bba727c50d3589c4e3",
+      "bytes": 4658,
+      "snapshot_on": "2026-12-12"
+    },
+    {
+      "path": "data/phase2/tmdb_catalog.manifest.json",
+      "exists": true,
+      "sha256": "0d5bd4b5d88bbbed594486050e7705a2db92eb7f183f5629cd8ff1506177a8f4",
+      "bytes": 5805,
+      "snapshot_on": "2026-12-12"
+    },
+    {
+      "path": "docs/Phase2-report.md",
+      "exists": true,
+      "sha256": "e6d8e98fce3eb5215e533c9b6a230b62b17fb8f22477834cfe8bbd2db1236615",
+      "bytes": 9447,
+      "snapshot_on": "2026-12-12"
+    },
+    {
+      "path": "docs/ci-delivery.md",
+      "exists": true,
+      "sha256": "9e251895d7c82e00036189d4b133846bcd11009a954971f9a779cb74edd1e2ff",
+      "bytes": 4365,
+      "snapshot_on": "2026-12-12"
+    },
+    {
+      "path": "docs/superpowers/plans/2026-12-12-provider-counts-reset.md",
+      "exists": true,
+      "sha256": "32db5dc5ae8cefa54d1900a21d50d384092d7d71cc63db9ae32997e581a4582c",
+      "bytes": 2225,
+      "snapshot_on": "2026-12-12"
+    },
+    {
+      "path": "docs/superpowers/plans/2026-12-12-provider-visibility.md",
+      "exists": true,
+      "sha256": "4e73094f0c815bc50ff5c5fb91cfc2accb4063c5ad6ee2bf84c25a175b0a8044",
+      "bytes": 3821,
+      "snapshot_on": "2026-12-12"
+    },
+    {
+      "path": "docs/superpowers/specs/2026-12-12-provider-visibility-design.md",
+      "exists": true,
+      "sha256": "4ef540a2dc4e0f3abbca7a4cb027ee31331465b825dac6aeeded9a680ddd1949",
+      "bytes": 2384,
+      "snapshot_on": "2026-12-12"
+    },
+    {
+      "path": "evaluation/ci-attempts.json",
+      "exists": true,
+      "sha256": "4b1584ea419c4bf115918305c32dd4540789cf746990b75c09662000554e3d6e",
+      "bytes": 1839,
+      "snapshot_on": "2026-12-12"
+    },
+    {
+      "path": "evaluation/pilot-kit/README.md",
+      "exists": true,
+      "sha256": "867d384121371e5f0a1ccaf7196df5fb4dad46f73eb44e7462962268d5cf1280",
+      "bytes": 4383,
+      "snapshot_on": "2026-12-12"
+    },
+    {
+      "path": "evaluation/pilot-review/README.md",
+      "exists": true,
+      "sha256": "8b0361b3e7c56d18c8b793a1acdaa09cda7c2957c989a2fcca9444c763e2011f",
+      "bytes": 4772,
+      "snapshot_on": "2026-12-12"
+    },
+    {
+      "path": "evaluation/pilot-review/issues.csv",
+      "exists": true,
+      "sha256": "716bda7bc82ba82440fed45c2ac13a1362d8031fe1369792a843ccc245f7b2b1",
+      "bytes": 2274,
+      "snapshot_on": "2026-12-12"
+    },
+    {
+      "path": "evaluation/pilot-review/provenance.json",
+      "exists": true,
+      "sha256": "e750f54584e982d8ed9d4d2d4300293661472e185b81a4836a5b582fa1cbc648",
+      "bytes": 1708,
+      "snapshot_on": "2026-12-12"
+    },
+    {
+      "path": "evaluation/provider-counts-reset/native-built-bundle.json",
+      "exists": true,
+      "sha256": "7d54b0a23a2552cd347211cff6087fa842bcb84353abdccacc297cded9819cca",
+      "bytes": 170,
+      "snapshot_on": "2026-12-12"
+    },
+    {
+      "path": "evaluation/provider-counts-reset/tdd.json",
+      "exists": true,
+      "sha256": "68e554a14a838fc6ebb4ed9e4ac533265d2212d43480f63e273f30165ab83d03",
+      "bytes": 374,
+      "snapshot_on": "2026-12-12"
+    },
+    {
+      "path": "evaluation/provider-counts-reset/verification.json",
+      "exists": true,
+      "sha256": "1b646ca24ad4517dd51913d5e132ad70ecfe2d86f251e276a9ae2a3f9b33294a",
+      "bytes": 1132,
+      "snapshot_on": "2026-12-12"
+    },
+    {
+      "path": "evaluation/provider-visibility/retest-feedback.csv",
+      "exists": true,
+      "sha256": "0b51f63dbe5599c946d1fa4092f666803796807f7db3442f5073fd13ad4eba1b",
+      "bytes": 341,
+      "snapshot_on": "2026-12-12"
+    },
+    {
+      "path": "evaluation/provider-visibility/retest-review.json",
+      "exists": true,
+      "sha256": "567ce1f28dc23ebc73b1cee49dfc2c17200fa811a61bd38289abd5e8e112be5e",
+      "bytes": 1476,
+      "snapshot_on": "2026-12-12"
+    },
+    {
+      "path": "evaluation/provider-visibility/retest-review.md",
+      "exists": true,
+      "sha256": "361d279e2fb39af76c2a625711130c702709456d60355aff7cf2595423a3799d",
+      "bytes": 5149,
+      "snapshot_on": "2026-12-12"
+    },
+    {
+      "path": "evaluation/provider-visibility/swift-checks.json",
+      "exists": true,
+      "sha256": "be34403dbd335fbde12258d9c3eda00c63498bc43668184486097e22f27544ed",
+      "bytes": 726,
+      "snapshot_on": "2026-12-12"
+    },
+    {
+      "path": "evaluation/provider-visibility/tdd.json",
+      "exists": true,
+      "sha256": "6b807f7cbc7e4880ee66432a6d7e345877c44bc8f40ef7dc5db34e082acf2b53",
+      "bytes": 488,
+      "snapshot_on": "2026-12-12"
+    },
+    {
+      "path": "scripts/ci/check_assets.py",
+      "exists": true,
+      "sha256": "8937f0257eb6439c2fd180e08d82241e4fd793d78fdde9740eba5edfcd52e3f1",
+      "bytes": 3291,
+      "snapshot_on": "2026-12-12"
+    },
+    {
+      "path": "scripts/ci/run_swift_checks.py",
+      "exists": true,
+      "sha256": "302ead61e05e11d00c391ba40bf3972c69ba83a103d47f0acdb6c0674e6d920d",
+      "bytes": 3424,
+      "snapshot_on": "2026-12-12"
+    },
+    {
+      "path": "scripts/pilot_tmdb.py",
+      "exists": true,
+      "sha256": "03ad92691a5a57232e37bdf7232301eaa81ac8400b1591103835ad71129b6a2e",
+      "bytes": 4744,
+      "snapshot_on": "2026-12-12"
+    }
+  ],
+  "authoring_guidance": [
+    {
+      "local_source": "/Users/apple/.codex/skills/.system/skill-creator/SKILL.md",
+      "sha256": "6656e54755638e8efcf275a472b9672eaa8a9a1b9e59dc210e275b03b59e1e66",
+      "read_on": "2026-12-12",
+      "source_text_copied": false
+    },
+    {
+      "local_source": "/Users/apple/.codex/plugins/cache/openai-curated-remote/superpowers/7.1.0/skills/writing-skills/SKILL.md",
+      "sha256": "cbcc3623470fe1a73b81c5f67fd61856e7fe9318129661949355976872bab233",
+      "read_on": "2026-12-12",
+      "source_text_copied": false
+    }
+  ],
+  "private_originals": "Not copied or inspected in this reconstruction. Existing provenance records retain original User1.docx and V0.2.docx hashes."
+}

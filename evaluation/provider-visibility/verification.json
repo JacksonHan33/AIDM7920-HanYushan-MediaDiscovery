@@ -27,9 +27,12 @@
   "command_line_release": "failed:CoreSimulator unavailable; no unsigned Release pass claimed",
   "certificate_chain_shell_verify": "CSSMERR_TP_NOT_TRUSTED; not claimed as independently verified",
   "review": "Independent static review found no important scoped issues; layout/VoiceOver/device tasks require actual retest",
-  "ui_test": "not performed by agent; student retest pending",
+  "ui_test": "Agent did not perform phone UI tests; student supplied one returning actual-App user qualitative retest,1.0.1build2 on2026-12-12",
   "participant_retest_rows": 0,
   "unrelated_report_and_pilot_files": "Preserved; not included in feature commit",
   "public_release_or_moodle_submission": false,
-  "worktree": "External worktree creation blocked by sandbox; feature branch in original checkout; no linked worktree created"
+  "worktree": "External worktree creation blocked by sandbox; feature branch in original checkout; no linked worktree created",
+  "participant_retest_feedback_records": 1,
+  "participant_retest_record": "evaluation/provider-visibility/retest-review.json",
+  "participant_retest_rows_note": "Original structured task-attempt template remains empty; separate qualitative feedback record is1, not a fabricated attempt log"
 }

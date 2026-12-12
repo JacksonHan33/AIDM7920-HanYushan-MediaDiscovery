@@ -1,4 +1,6 @@
-# 1.0.2 (build 3) focused retest — pending participant results
+# 1.0.2 (build 3) optional checklist — not scheduled
+
+**Superseded:** The student closed the agreed revision/retest at1.0.1(build2). No further participant retest is requested or scheduled. Steps below are historical preparation only; no outcomes are claimed.
 
 Open the existing `product/ios/MoodCheck.xcodeproj` in Xcode, keep the MoodCheck scheme, select your connected iPhone and press Command-R. Do not delete the installed App. Confirm version 1.0.2 (3) in the Films data-source disclosure.
 

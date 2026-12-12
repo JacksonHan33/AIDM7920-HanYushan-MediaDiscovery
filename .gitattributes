@@ -4,3 +4,13 @@
 # New analysis tables use LF; original Phase1 raw exports remain untouched.
 analysis/phase2_catalog/*.csv text eol=lf
 analysis/phase2_catalog/tables/*.csv text eol=lf
+
+# Preserve exact captured evidence and standard CSV CRLF without rewriting records.
+evaluation/review-deployment/*.log -whitespace
+evaluation/restoration-final/*.log -whitespace
+evaluation/blocked-defect-current/*.txt -whitespace
+evaluation/blocked-defect-current/mutation.patch -whitespace
+docs/skills-archive/*.csv whitespace=cr-at-eol
+evaluation/pilot-review/*.csv whitespace=cr-at-eol
+evaluation/pilot-kit/*.csv whitespace=cr-at-eol
+evaluation/provider-visibility/retest-feedback.csv whitespace=cr-at-eol

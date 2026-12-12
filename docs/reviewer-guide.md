@@ -4,7 +4,7 @@
 
 ## Review route
 
-1. Read the [final report](AIDM7920-HanYushan-Phase2-Report.pdf), including its evidence, AI-use, self-evaluation and references appendices.
+1. Read the [Moodle short report](moodle/AIDM7920-HanYushan-Phase2-Moodle-Report.pdf) and [requirements audit](final/assignment-requirements-audit.md). It has no evidence appendices; the earlier [six-page overview](AIDM7920-HanYushan-Phase2-Report.pdf) is GitHub supporting material, prepared before the brief audit. The completed delivery routes and bounded historical task-record gaps are tracked in the current checklist.
 2. Inspect the [catalog statistics PDF](../analysis/phase2_catalog/Mood-Harbour-Catalog-Evidence.pdf), [workbook](../analysis/phase2_catalog/Mood-Harbour-Catalog-Codebook.xlsx) and [45-variable codebook](../analysis/phase2_catalog/codebook.csv). These support the report; the catalog PDF is not the final report.
 3. View the [eight genuine public phone screenshots](../evaluation/media/screenshots/) and their [manifest](../evaluation/media/screenshots-manifest.json). Read the [media limitations](../evaluation/media/README.md). Artwork previews under `docs/previews/` are not phone screenshots.
 4. Run the native app from source using the steps below. Instructor `fffchaobu` has verified WRITE access; no access change is required.
@@ -69,3 +69,10 @@ The catalog audit describes a selected 1,500-title dataset, not market share or 
 The original recording includes personal information, is silent and remains in ignored `evaluation/media/raw/`. Do not publish raw captures. The [90-second privacy-minimized public cut](../evaluation/media/Mood-Harbour-Demo.mp4) preserves real visible operations from source seconds 36–126 and excludes personal check-in/history segments. Its [manifest](../evaluation/media/demo-manifest.json) records edits, hash and review scope. It has no audio stream. Device music audibility is student-reported.
 
 The [Phase 1 tag](https://github.com/JacksonHan33/AIDM7920-HanYushan-MediaDiscovery/tree/phase1-analytics) and HTML [VibePick](../product/vibepick.html) / [MoodFlix](../product/moodflix.html) are historical browser prototypes. They do not run or represent the native app. The current [submission checklist](submission-checklist.md) tracks the final report and demo alongside pending releases and Moodle delivery; older planning/audit documents retain historical snapshots.
+
+
+## Final delivery routes
+
+Use Releasev0.2-submission for the frozen App1.0.2(build3) source541de2b. Its source differs from the user-retested1.0.1(build2),925b896; keep those identities separate. The final PDF and evidence are Release attachments generated from the separately recorded publishing integration commit.
+
+Native simulator deployment48958342778 built/installed/launched and checked the App process after8seconds; controlled failure48958266140 blocked that job. Earlier-version restoration48961797193 additionally restored af372b7 and passed9Python/9Swift/resource checks plus native simulator execution. This is actual ephemeral execution, not physical distribution, permanent interactive hosting or a new participant test. Logs are retained under evaluation/review-deployment/ and evaluation/restoration-final/.

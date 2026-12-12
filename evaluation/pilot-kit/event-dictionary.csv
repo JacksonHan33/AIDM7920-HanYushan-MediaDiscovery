@@ -1,0 +1,10 @@
+event_name,meaning,record_when,repeat_rule,required_fields
+session_started,Consented adult begins a session,After adult/consent confirmation,Once per session,participant_code|traffic_type|session_id|release_label|timestamp
+task_started,An assigned task attempt begins,At start of each actual task attempt,Once per task/attempt,participant_code|session_id|release_label|task_id|attempt_no|timestamp
+assistance_given,Observer gives operational help,When help is actually given,Record each distinct help event,participant_code|session_id|task_id|attempt_no|timestamp|notes
+product_error,Observed product malfunction or unexpected state,At the observed error,Record distinct errors; do not duplicate notes as new people,participant_code|session_id|task_id|attempt_no|timestamp|notes
+external_limitation,Network or external provider prevents an action,At the observed external limitation,Separate from confirmed product defect,participant_code|session_id|task_id|attempt_no|timestamp|notes
+task_completed,Observed completion of task criteria,When all criteria are met,One terminal outcome per attempt; annotate assistance,participant_code|session_id|task_id|attempt_no|timestamp|notes
+task_incomplete,Attempt stops before task criteria,At stopping or observation end,One terminal outcome per attempt; record reason,participant_code|session_id|task_id|attempt_no|timestamp|notes
+participant_withdrew,Participant chooses to stop,At withdrawal,Do not classify withdrawal as success,participant_code|session_id|timestamp
+session_ended,Observation session ends,At actual end,Once per session,participant_code|session_id|release_label|timestamp

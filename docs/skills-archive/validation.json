@@ -1,0 +1,47 @@
+{
+  "validated_on": "2026-12-12",
+  "status": "passed_fallback_static_checks_only",
+  "skill_packages": [
+    {
+      "package": "analyze-and-report",
+      "status": "passed_restricted_frontmatter_and_required_sections",
+      "bytes": 3574
+    },
+    {
+      "package": "build-media-mvp",
+      "status": "passed_restricted_frontmatter_and_required_sections",
+      "bytes": 3335
+    },
+    {
+      "package": "collect-media-data",
+      "status": "passed_restricted_frontmatter_and_required_sections",
+      "bytes": 3182
+    },
+    {
+      "package": "test-and-release",
+      "status": "passed_restricted_frontmatter_and_required_sections",
+      "bytes": 3645
+    },
+    {
+      "package": "validate-media-data",
+      "status": "passed_restricted_frontmatter_and_required_sections",
+      "bytes": 2938
+    }
+  ],
+  "official_quick_validate": "Attempted, could not run: PyYAML missing in both available Python environments; no installation performed",
+  "fallback_validation": "Known two-key plain-scalar YAML subset, required fields, name syntax/length, description boundary/length, required sections and absence of scaffold TODOs checked locally",
+  "task_matrix_rows": 16,
+  "original_participant_task_slots": 15,
+  "returning_user_subtask_rows": 1,
+  "all_original_task_outcomes_assistance_exact_dates_builds_unknown": true,
+  "returning_participant_not_mapped_to_original_ID": true,
+  "source_hashes_verified": 35,
+  "app_or_statistics_reexecuted": false,
+  "new_participant_tests": false,
+  "new_skill_behavioral_tests": false,
+  "historical_invocations_inferred": false,
+  "repository_write": "denied; staged only",
+  "installed_into_agent_discovery_path": false,
+  "commit_or_push": false,
+  "limits": "Static structure, CSV/schema invariants, evidence-reference existence and read-time hashes checked. This does not establish skill behavior, historical invocation, recovered task completion or course compliance."
+}

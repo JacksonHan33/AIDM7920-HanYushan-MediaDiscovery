@@ -1,0 +1,84 @@
+name: Mood Harbour CI and build delivery
+
+on:
+  push:
+    branches: [main]
+    tags: ['v*']
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: mood-harbour-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  verify-and-build:
+    name: Tests, assets and unsigned iOS build
+    runs-on: macos-15-intel
+    timeout-minutes: 30
+    env:
+      DEVELOPER_DIR: /Applications/Xcode_26.3.app/Contents/Developer
+    defaults:
+      run:
+        shell: bash
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+          cache-dependency-path: scripts/ci/requirements.txt
+      - name: Record toolchain
+        run: |
+          mkdir -p build/ci
+          xcodebuild -version | tee build/ci/toolchain.txt
+          xcrun --sdk iphoneos --show-sdk-version | tee -a build/ci/toolchain.txt
+          swift --version | tee -a build/ci/toolchain.txt
+          python --version | tee -a build/ci/toolchain.txt
+          git rev-parse HEAD | tee build/ci/commit.txt
+      - name: Install test dependencies
+        run: python -m pip install -r scripts/ci/requirements.txt
+      - name: Python catalog and audio tests
+        run: |
+          set -o pipefail
+          python -m unittest discover -s tests -p 'test_*.py' -v 2>&1 | tee build/ci/python-tests.log
+      - name: Existing Swift model and resource checks
+        run: python scripts/ci/run_swift_checks.py
+      - name: Verify catalog, icon and source packaging
+        run: python scripts/ci/check_assets.py
+      - name: Build unsigned iOS Release
+        run: |
+          set -o pipefail
+          xcodebuild -project product/ios/MoodCheck.xcodeproj \
+            -scheme MoodCheck -configuration Release -sdk iphoneos \
+            -destination 'generic/platform=iOS' \
+            -derivedDataPath "$RUNNER_TEMP/MoodHarbourBuild" \
+            -resultBundlePath build/ci/MoodHarbour.xcresult \
+            CODE_SIGNING_ALLOWED=NO CODE_SIGNING_REQUIRED=NO DEVELOPMENT_TEAM= \
+            build 2>&1 | tee build/ci/xcodebuild.log
+      - name: Verify and package build artifact
+        run: |
+          APP="$RUNNER_TEMP/MoodHarbourBuild/Build/Products/Release-iphoneos/MoodCheck.app"
+          python scripts/ci/check_assets.py --built-app "$APP" --output build/ci/built-bundle.json
+          ditto -c -k --keepParent "$APP" "build/ci/MoodHarbour-unsigned-${GITHUB_SHA}.zip"
+          cat > build/ci/BUILD-NOTES.txt <<'NOTES'
+          Mood Harbour — unsigned iOS build artifact
+          This ZIP is build evidence, not an installable iPhone distribution.
+          It has no developer signature/provisioning profile. To run on a phone,
+          open the source in Xcode and select an authorized development Team.
+          Automated model/resource checks do not constitute UI or clinical tests.
+          NOTES
+      - name: Upload logs and build evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: MoodHarbour-build-evidence-${{ github.sha }}
+          path: build/ci/
+          if-no-files-found: error
+          retention-days: 30

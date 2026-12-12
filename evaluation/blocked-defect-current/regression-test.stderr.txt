@@ -1,0 +1,1 @@
+main/main.swift:4: Fatal error: reset preserves viewing region and title query

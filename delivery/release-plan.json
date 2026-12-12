@@ -1,0 +1,34 @@
+{
+  "authorization": "Student explicitly authorized completing items1\u20134, including the two numbered Releases, in this chat on12December2026.",
+  "source_and_materials": "Release tags identify immutable App source snapshots; final report/evidence attachments are generated from the publishing integration commit, recorded in the publication receipt.",
+  "releases": [
+    {
+      "tag": "v0.1-working",
+      "source_commit": "af372b7e8ae78e1a71b6d358b6e1569b96d411be",
+      "title": "Mood Harbour v0.1 \u2014 Working native prototype",
+      "prerelease": true,
+      "notes_file": "docs/final/v0.1-working-notes.md",
+      "assets": [
+        "delivery/AIDM7920-HanYushan-Phase2-Moodle-Report.pdf",
+        "delivery/SHA256SUMS.txt",
+        "delivery/submission-manifest.json"
+      ]
+    },
+    {
+      "tag": "v0.2-submission",
+      "source_commit": "541de2bcd184a130bcfb13c2b11e5b6b5df608fa",
+      "title": "Mood Harbour v0.2 \u2014 Phase2 submission",
+      "prerelease": false,
+      "notes_file": "docs/final/v0.2-submission-notes.md",
+      "assets": [
+        "delivery/AIDM7920-HanYushan-Phase2-Moodle-Report.pdf",
+        "delivery/Mood-Harbour-Supporting-Evidence.zip",
+        "delivery/SHA256SUMS.txt",
+        "delivery/submission-manifest.json",
+        "docs/presentation/english-final/Mood-Harbour-English-8min.pptx",
+        "docs/presentation/english-final/Mood-Harbour-English-Script.txt",
+        "evaluation/media/Mood-Harbour-Demo.mp4"
+      ]
+    }
+  ]
+}

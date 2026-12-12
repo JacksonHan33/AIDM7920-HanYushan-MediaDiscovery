@@ -13,5 +13,6 @@
   "gui_report": "Retained in Xcode Report Navigator; not exported",
   "command_line_release_attempt": "Failed at asset compilation: sandboxed CoreSimulator unavailable; not a successful Release build",
   "phone_install_or_ui_retest": "not performed by agent; student Run/retest pending",
-  "publish_signed_binary": false
+  "publish_signed_binary": false,
+  "student_reported_followup": "A returning user actual-App qualitative retest for1.0.1(build2) received;see retest-review.json. The agent did not independently perform phone UI tests."
 }

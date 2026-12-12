@@ -1,0 +1,34 @@
+{
+  "kind": "local product-defect run; not hosted CI",
+  "created_utc": "2026-12-12T09:17:09.992415+00:00",
+  "repository": "/Users/apple/Documents/AIDM7920-HanYushan-MediaDiscovery",
+  "scope": "Existing deterministic Swift model test only; no participant or phone UI tests",
+  "hypothesis": "Removing region preservation from FilmFilter.resetPreferences resets US to default HK and the existing reset assertion detects it.",
+  "mutation": "Remove savedRegion capture and region restoration; retain query restoration and every other production/test line.",
+  "regression_test_exit_code": -4,
+  "regression_failure_assertion": "reset preserves viewing region and title query",
+  "restored_test_exit_code": 0,
+  "isolation": {
+    "temporary_directory": "/private/tmp/mood-harbour-reset-regression-7tcu1sei",
+    "original_sha256": "3cd1cc83e8ddf18d2c49b8f6a54c3398fc8e263b86ae5d194e7a101391c59af7",
+    "regression_sha256": "85540355563f011845a8439f8fdd412a2eb38269b09a60ae2477c56a9f747f3f",
+    "restored_sha256": "3cd1cc83e8ddf18d2c49b8f6a54c3398fc8e263b86ae5d194e7a101391c59af7",
+    "test_sha256": "f57fdc841a68f83c64834511124257f800a8555088b6721e3b4f49b2fe713dc4",
+    "copied_test_unchanged": true,
+    "temporary_directory_cleaned_on_exit": true
+  },
+  "shared_inputs_before": {
+    "product/ios/MoodCheck/Models.swift": "3cd1cc83e8ddf18d2c49b8f6a54c3398fc8e263b86ae5d194e7a101391c59af7",
+    "tests/swift/film_result_counts_checks.swift": "f57fdc841a68f83c64834511124257f800a8555088b6721e3b4f49b2fe713dc4",
+    ".github/workflows/mood-harbour-ci.yml": "642cc9cf06ff5fb7c92ff64a9474c6d21c055a4cc0de15d3348adb459e7ce86e"
+  },
+  "shared_inputs_after": {
+    "product/ios/MoodCheck/Models.swift": "3cd1cc83e8ddf18d2c49b8f6a54c3398fc8e263b86ae5d194e7a101391c59af7",
+    "tests/swift/film_result_counts_checks.swift": "f57fdc841a68f83c64834511124257f800a8555088b6721e3b4f49b2fe713dc4",
+    ".github/workflows/mood-harbour-ci.yml": "642cc9cf06ff5fb7c92ff64a9474c6d21c055a4cc0de15d3348adb459e7ce86e"
+  },
+  "shared_inputs_unchanged": true,
+  "workflow_files": [
+    ".github/workflows/mood-harbour-ci.yml"
+  ]
+}

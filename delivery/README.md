@@ -1,15 +1,14 @@
-# Mood Harbour — submission handoff
+# Mood Harbour final handoff
 
-This folder holds prepared files for student review. Deadline: **12 December 2026, 14:00 Hong Kong**. The student reports no new requirements; the original instructor brief and Moodle upload fields have not been independently located. File roles below are handoff recommendations, not certified Moodle requirements.
+For Moodle, select **AIDM7920-HanYushan-Phase2-Moodle-Report.pdf** only. Its exact bytes are attached to the submission Releasev0.2-submission and matched by SHA256SUMS.txt. The earlier six-page overview and supporting ZIP are GitHub evidence, not Moodle attachments.
 
-| File | Purpose |
+| Material | Purpose |
 |---|---|
-| [Final report](AIDM7920-HanYushan-Phase2-Report.pdf) | Main report candidate: six pages, including real screenshots, research/revision evidence, AI disclosure, self-evaluation and references. Byte-identical to the canonical report under `docs/`. |
-| [Supporting evidence](Mood-Harbour-Supporting-Evidence.zip) | Statistics PDF, workbook/codebook/tables, rationale, real screenshots, silent 90-second demo and provenance. Optional attachment if the submission permits supporting files; also preserved in GitHub. |
-| [Checksums](SHA256SUMS.txt) / [manifest](submission-manifest.json) | Match the exact report and ZIP selected for delivery. These are verification records, not a submission receipt. |
+| AIDM7920-HanYushan-Phase2-Moodle-Report.pdf | Final APA short report with source Release tags/full SHA; no evidence appendices. |
+| Mood-Harbour-Supporting-Evidence.zip | GitHub-only research, feedback, technical and presentation evidence; not an App installer. |
+| SHA256SUMS.txt / submission-manifest.json | Verify exact report and evidence ZIP. |
+| release-plan.json | Exact approved source snapshots and attachment paths. |
 
-Public native source: https://github.com/JacksonHan33/AIDM7920-HanYushan-MediaDiscovery . Follow [the reviewer guide](../docs/reviewer-guide.md) for Xcode execution. The supporting ZIP is not an app installer; no installable IPA or TestFlight link is supplied. Historical Phase1 web pages do not run the native app.
+App sourcev0.2-submission is541de2b, App1.0.2(build3). The user-retested source remains925b896,1.0.1(build2); no new participant round is claimed. Final materials come from the publishing integration commit recorded in the receipt, rather than pretending generated reports existed in the old App source tags.
 
-Rebuild this folder after changing any included file with `python3 analysis/scripts/package_submission.py`. Do not change the report between GitHub publication and Moodle selection without rebuilding and rechecking hashes.
-
-Before final submission: preview the PDF, verify the actual Moodle fields, select the exact report above and any permitted attachments, complete final submission, then reopen/download the submitted files and retain the receipt. Numbered GitHub Releases and Moodle submission remain pending until actually performed and verified.
+Actual publication and attachment download verification is retained under evaluation/releases/. Final English presentation/script: docs/presentation/english-final/. Only actual Moodle final submission creates a submission receipt; the student performs that action. No TestFlight/App Store distribution or complete historical task-rate log is claimed.

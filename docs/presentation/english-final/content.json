@@ -1,0 +1,155 @@
+[
+  {
+    "title": "Mood Harbour",
+    "tag": "AIDM7920 · PHASE 2",
+    "headline": "Find a film.\nMake room to unwind.",
+    "seconds": 30,
+    "notes": "Hello, I am Han Yushan. Mood Harbour is my native iPhone prototype for everyday media discovery and optional leisure activities. It brings film browsing, a short breathing exercise and creative scene arrangement into one coastal experience. Today, I will show how I developed it from two early concepts into a working product, how data shaped the design, and how real user feedback led to a specific improvement.",
+    "source": "docs/moodle/Phase2-Moodle-Report.md"
+  },
+  {
+    "title": "One place for everyday downtime.",
+    "tag": "THE PRODUCT",
+    "seconds": 45,
+    "lines": [
+      "Discover something to watch.",
+      "Take an optional breathing pause.",
+      "Arrange a scene at your own pace."
+    ],
+    "notes": "Mood Harbour is designed around a simple situation: someone has a little free time and wants an enjoyable next step. They may want to find a film, take a short pause, or arrange objects in a relaxing scene. Film discovery remains the media core. The other activities are optional, so users can choose how they spend their time. This gives the prototype a coherent identity without forcing everyone through the same routine. My design priority was to make those choices feel connected through a consistent visual language, local persistence and clear controls.",
+    "source": "product/ios/MoodCheck; docs/phase2-evidence-to-features.md"
+  },
+  {
+    "title": "The direction came from evidence.",
+    "tag": "RESEARCH → DESIGN",
+    "seconds": 50,
+    "metrics": [
+      [
+        "31",
+        "Phase 1 responses"
+      ],
+      [
+        "9 / 31",
+        "reported uncertainty about\nwhich service carries a film"
+      ]
+    ],
+    "lines": [
+      "VibePick + MoodFlix established the starting concepts.",
+      "Platform uncertainty informed the region/provider priority."
+    ],
+    "notes": "The project began with VibePick and MoodFlix, two HTML concepts explored in Phase 1. I collected 31 questionnaire responses. In that sample, nine responses identified uncertainty about which service carries a film. This helped make regional provider information a practical design priority. I also reviewed academic and technical sources to separate design inspiration from evidence of effectiveness. For example, research on autonomy informed voluntary choices in the leisure activities. The questionnaire supported the initial direction; the later native App was then assessed separately through hands-on feedback. This keeps the evidence connected to the decisions it can actually support.",
+    "source": "docs/moodle/Phase2-Moodle-Report.md; analysis/phase2_catalog/phase1-reuse.json; docs/phase2-literature-verification.md"
+  },
+  {
+    "title": "A catalogue that can be traced.",
+    "tag": "DATA FOUNDATION",
+    "seconds": 55,
+    "metrics": [
+      [
+        "1,500",
+        "unique film records"
+      ],
+      [
+        "45",
+        "coded variables"
+      ]
+    ],
+    "lines": [
+      "189 legacy + 1,399 expansion − 88 overlaps",
+      "Reproducible counts, field definitions and source records"
+    ],
+    "notes": "The film catalogue is a functional part of the product, not just background research. It contains 1,500 unique titles after combining 189 legacy records with 1,399 expansion records and removing 88 overlaps. A 45-variable codebook documents the fields used in the audit. This supports reproducibility: a reviewer can trace the counts, understand missing values and connect the data to filters in the App. The chart shows historical regional provider-record counts from the same selected catalogue. Those records support the source-information feature, while the codebook makes their meaning explicit. This is a descriptive audit of our dataset rather than a claim about the whole streaming market.",
+    "source": "analysis/phase2_catalog/README.md; analysis/phase2_catalog/codebook.csv; evaluation/provider-visibility/retest-review.md"
+  },
+  {
+    "title": "From preference to a film worth exploring.",
+    "tag": "FILM DISCOVERY",
+    "seconds": 60,
+    "lines": [
+      "Filter by title, genre and original language.",
+      "Inspect details and save a favourite.",
+      "Choose a viewing region and follow source links."
+    ],
+    "notes": "The main media journey turns the catalogue into something a person can use. Users can search for a title, select a genre or original language, and narrow the results to their preferences. They can inspect a film, save it as a favourite, choose a viewing region and follow an external source link. Favourites and the viewing-region preference persist locally. Temporary exploration resets after backgrounding or a new launch, while ordinary tab switching retains the current exploration. I also added pagination and clearer spacing so that browsing is manageable on a phone. These are real product behaviours implemented in the native prototype. The screenshots shown here come from the actual phone, rather than an idealised interface mock-up.",
+    "source": "docs/reviewer-guide.md; evaluation/film-session-verification.json; evaluation/media/screenshots-manifest.json"
+  },
+  {
+    "title": "A coastal world, made interactive.",
+    "tag": "CREATIVE LEISURE",
+    "seconds": 55,
+    "metrics": [
+      [
+        "3",
+        "independent scenes"
+      ],
+      [
+        "63",
+        "movable objects in total"
+      ]
+    ],
+    "lines": [
+      "Seaside desk · Flower shop · Café",
+      "Save your arrangement. Choose whether music plays."
+    ],
+    "notes": "The decorating activity gives Mood Harbour a distinctive visual identity. There are three scenes: a seaside desk, a flower shop and a café. Together, they contain 63 movable objects, with 22, 18 and 23 objects respectively. Each scene keeps its own saved arrangement, and users control the music. Developing this feature involved more than producing attractive pictures. I repeatedly checked object scale, shelf contact, overlap, dragging and the relationship between the tray and the scene. That work turned the original visual direction into an interactive activity. The scene artwork on this slide shows the intended visual world, while the accompanying phone capture shows it running inside the App.",
+    "source": "evaluation/media/screenshots-manifest.json; docs/previews/; tests/desk/scene_checks.swift; docs/moodle/Phase2-Moodle-Report.md"
+  },
+  {
+    "title": "Real users set the priorities.",
+    "tag": "FORMATIVE EVALUATION",
+    "seconds": 55,
+    "metrics": [
+      [
+        "5",
+        "consenting adult users"
+      ],
+      [
+        "8–11 Dec",
+        "hands-on use window"
+      ]
+    ],
+    "lines": [
+      "Make region and provider information easier to notice.",
+      "Simplify entry points and improve readability.",
+      "Keep the coastal tone and voluntary activities."
+    ],
+    "notes": "Five consenting adults used the App during December eighth to eleventh. Their feedback gave the project a clearer set of priorities. They wanted regional provider information to be easier to notice, simpler entry points for recording and breathing, and more readable text. They also valued the coastal tone and the decorating activities. I organised those comments into an issue table so that feedback could be linked to a design response. This was a formative qualitative evaluation: its purpose was to identify concrete usability concerns in a working prototype. I then selected the region and provider visibility issue for the agreed revision, keeping the scope focused enough to implement and examine properly.",
+    "source": "evaluation/pilot-review/provenance.json; evaluation/pilot-review/issues.csv; evaluation/pilot-review/README.md"
+  },
+  {
+    "title": "One revision. A clearer first impression.",
+    "tag": "FEEDBACK → CHANGE → RETEST",
+    "seconds": 55,
+    "lines": [
+      "Before: regional records required deeper exploration.",
+      "1.0.1: region menu and provider records moved forward.",
+      "Retest: the selected region was easier to notice."
+    ],
+    "notes": "The selected issue was specific: users had to work too hard to find regional provider information. In version 1.0.1, build two, I made the region menu more prominent, placed selected-region provider records on result cards, and brought the provider section forward in the detail view. One returning user then operated the real App again and supplied feedback. They reported that the selected region was easier to see, and they did not interpret the wording as a guarantee of playback. Other count and filter questions remained, so I describe the outcome as a targeted improvement in visibility. The important achievement is the traceable cycle: a real concern, a bounded change and a real follow-up response.",
+    "source": "evaluation/provider-visibility/retest-review.md; evaluation/provider-visibility/retest-feedback.csv; source925b8967384ba0e20035ffaba4d0b52bc6020495"
+  },
+  {
+    "title": "Reliability was demonstrated.",
+    "tag": "ENGINEERING EVIDENCE",
+    "seconds": 45,
+    "lines": [
+      "Existing contract detects a real region-reset regression.",
+      "The failing hosted run blocks the deployment job.",
+      "Restoring the original source passes the same check."
+    ],
+    "notes": "The engineering evidence includes a controlled demonstration of failure detection. On a separate verification branch, I deliberately removed region preservation from the actual reset logic. The code compiled, but the existing product contract failed at the expected assertion, and the dependent deployment job was skipped. Restoring the exact original source made the same hosted contract pass. The restored source was then automatically built, installed and launched in a hosted iOS simulator, with deployment logs and a screenshot saved. This gives the project a reproducible path from a product check to a running native review environment, without changing participant records.",
+    "source": "evaluation/review-deployment/hosted-summary.json; hosted runs48958266140 and48958342778"
+  },
+  {
+    "title": "A working product.\nAn evidence-led process.",
+    "tag": "MOOD HARBOUR",
+    "seconds": 30,
+    "lines": [
+      "Native iPhone experience",
+      "Traceable catalogue and codebook",
+      "Real feedback, a focused revision and a retest"
+    ],
+    "notes": "Mood Harbour brings together a working native media experience, a traceable film catalogue and a documented user-led revision. My contribution was to connect research, product decisions and hands-on validation, while directing the AI tools and challenging weak outputs. The result is a course prototype that I can demonstrate, explain and support with evidence. Thank you for listening. I welcome your questions.",
+    "source": "docs/moodle/Phase2-Moodle-Report.md; docs/final/ai-use-and-self-evaluation.md"
+  }
+]

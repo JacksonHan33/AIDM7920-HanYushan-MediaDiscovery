@@ -1,0 +1,140 @@
+{
+  "archived_on": "2026-12-12",
+  "repository_head_at_read": "541de2bcd184a130bcfb13c2b11e5b6b5df608fa",
+  "packages": [
+    {
+      "category": "collect-media-data",
+      "package_path": "docs/skills-archive/packages/collect-media-data/SKILL.md",
+      "package_version": "archive-v1",
+      "packaged_on": "2026-12-12",
+      "historical_package_invocation": "not_verified",
+      "new_package_invoked": false,
+      "execution_evidence_status": "Archived acquisition manifest and source data support collection work; no named project-skill invocation log verified.",
+      "evidence_paths": [
+        "data/phase2/tmdb_catalog.manifest.json",
+        "analysis/phase2_catalog/provenance.json",
+        "data-scripts/expand_catalog_v2.py",
+        "scripts/pilot_tmdb.py"
+      ],
+      "behavioral_validation": "not_performed",
+      "installation_status": "archive_only_not_installed",
+      "origin": "Newly authored synthesis of existing project workflow; assignment Table 2 category; skill-creator structure"
+    },
+    {
+      "category": "validate-media-data",
+      "package_path": "docs/skills-archive/packages/validate-media-data/SKILL.md",
+      "package_version": "archive-v1",
+      "packaged_on": "2026-12-12",
+      "historical_package_invocation": "not_verified",
+      "new_package_invoked": false,
+      "execution_evidence_status": "Saved audit, exact reconciliation and codebook artifacts evidence validation work; named skill invocation not verified.",
+      "evidence_paths": [
+        "analysis/phase2_catalog/audit.json",
+        "analysis/phase2_catalog/provenance.json",
+        "analysis/phase2_catalog/verification.txt",
+        "analysis/phase2_catalog/codebook.csv",
+        "analysis/scripts/audit_current_catalog.py",
+        "analysis/scripts/build_phase2_codebook.py"
+      ],
+      "behavioral_validation": "not_performed",
+      "installation_status": "archive_only_not_installed",
+      "origin": "Newly authored synthesis of existing project workflow; assignment Table 2 category; skill-creator structure"
+    },
+    {
+      "category": "analyze-and-report",
+      "package_path": "docs/skills-archive/packages/analyze-and-report/SKILL.md",
+      "package_version": "archive-v1",
+      "packaged_on": "2026-12-12",
+      "historical_package_invocation": "not_verified",
+      "new_package_invoked": false,
+      "execution_evidence_status": "Saved analysis/report outputs and qualitative provenance evidence reporting work; this new package has no historical invocation.",
+      "evidence_paths": [
+        "analysis/phase2_catalog/phase1-reuse.json",
+        "analysis/phase2_catalog/sources/references.json",
+        "evaluation/pilot-review/provenance.json",
+        "evaluation/pilot-review/issues.csv",
+        "evaluation/provider-visibility/retest-review.json",
+        "analysis/scripts/audit_phase1_reuse.py",
+        "analysis/scripts/render_moodle_report.py"
+      ],
+      "behavioral_validation": "not_performed",
+      "installation_status": "archive_only_not_installed",
+      "origin": "Newly authored synthesis of existing project workflow; assignment Table 2 category; skill-creator structure"
+    },
+    {
+      "category": "build-media-mvp",
+      "package_path": "docs/skills-archive/packages/build-media-mvp/SKILL.md",
+      "package_version": "archive-v1",
+      "packaged_on": "2026-12-12",
+      "historical_package_invocation": "not_verified",
+      "new_package_invoked": false,
+      "execution_evidence_status": "Specs, source, RED/GREEN records and build verification evidence implementation work. Plans name executing-plans; this is a plan declaration, not an independent invocation transcript.",
+      "evidence_paths": [
+        "docs/superpowers/specs/2026-12-12-provider-visibility-design.md",
+        "docs/superpowers/plans/2026-12-12-provider-visibility.md",
+        "docs/superpowers/plans/2026-12-12-provider-counts-reset.md",
+        "evaluation/provider-visibility/tdd.json",
+        "evaluation/provider-counts-reset/tdd.json",
+        "evaluation/provider-counts-reset/verification.json"
+      ],
+      "behavioral_validation": "not_performed",
+      "installation_status": "archive_only_not_installed",
+      "origin": "Newly authored synthesis of existing project workflow; assignment Table 2 category; skill-creator structure"
+    },
+    {
+      "category": "test-and-release",
+      "package_path": "docs/skills-archive/packages/test-and-release/SKILL.md",
+      "package_version": "archive-v1",
+      "packaged_on": "2026-12-12",
+      "historical_package_invocation": "not_verified",
+      "new_package_invoked": false,
+      "execution_evidence_status": "Saved tests/build/CI records evidence checks. Complete release/deployment/restoration workflow and invocation of this new package are not established.",
+      "evidence_paths": [
+        ".github/workflows/mood-harbour-ci.yml",
+        "scripts/ci/run_swift_checks.py",
+        "scripts/ci/check_assets.py",
+        "evaluation/ci-attempts.json",
+        "docs/ci-delivery.md",
+        "evaluation/provider-visibility/swift-checks.json",
+        "evaluation/provider-counts-reset/verification.json",
+        "evaluation/provider-counts-reset/native-built-bundle.json"
+      ],
+      "behavioral_validation": "not_performed",
+      "installation_status": "archive_only_not_installed",
+      "origin": "Newly authored synthesis of existing project workflow; assignment Table 2 category; skill-creator structure"
+    }
+  ],
+  "other_skill_or_tool_evidence": [
+    {
+      "name": "UI/UX Pro Max",
+      "basis": "docs/Phase2-report.md Appendix B declares influence on coastal styling",
+      "evidence_level": "report_declaration_not_independent_invocation_log",
+      "version": "unknown"
+    },
+    {
+      "name": "superpowers:executing-plans",
+      "basis": "Provider visibility and provider-counts plans explicitly name this skill as implementation guidance",
+      "evidence_level": "plan_reference_not_independent_invocation_log",
+      "version": "unknown_for_historical_execution"
+    },
+    {
+      "name": "image generation",
+      "basis": "docs/Phase2-report.md declares generated scene artwork/logo concepts; assets exist",
+      "evidence_level": "declared_tool_workflow_not_proof_of_imagegen_SKILL_md_invocation",
+      "version": "unknown"
+    },
+    {
+      "name": "skill-creator",
+      "basis": "SKILL.md read in this archive session on 2026-12-12; used for package structure",
+      "evidence_level": "current_session_direct_read_not_historical_use",
+      "version": "current_local_file_SHA256_recorded"
+    },
+    {
+      "name": "superpowers:writing-skills",
+      "basis": "SKILL.md read in this archive session; no behavioral pressure testing/deployment performed under existing-records-only/no-commit scope",
+      "evidence_level": "current_session_direct_read_not_claim_of_full_workflow_completion",
+      "version": "7.1.0 file_snapshot"
+    }
+  ],
+  "claim_boundary": "Workflow output is not a named-skill invocation log; newly packaged archive does not retrospectively satisfy execution requirements."
+}

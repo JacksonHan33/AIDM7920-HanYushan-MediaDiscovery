@@ -1,0 +1,49 @@
+name: Native review deployment evidence
+on:
+  push:
+    branches: ['codex/review-evidence-*']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  product-contract:
+    name: Region reset product contract
+    runs-on: macos-15-intel
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Compile actual model and existing contract
+        run: |
+          mkdir -p build/review
+          cp tests/swift/film_result_counts_checks.swift build/review/main.swift
+          xcrun swiftc product/ios/MoodCheck/Models.swift build/review/main.swift -o build/review/contract
+      - name: Block a region-reset regression
+        run: |
+          set -o pipefail
+          ulimit -c 0
+          SWIFT_BACKTRACE=enable=no build/review/contract 2>&1 | tee build/review/contract.log
+      - name: Save executed contract evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: product-contract-${{ github.sha }}
+          path: build/review/
+          retention-days: 30
+  simulator-review:
+    name: Deploy native App to a running iOS simulator
+    needs: product-contract
+    runs-on: macos-15-intel
+    timeout-minutes: 30
+    env:
+      DEVELOPER_DIR: /Applications/Xcode_26.3.app/Contents/Developer
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build, install, launch and capture review environment
+        run: python3 scripts/ci/deploy_simulator_review.py
+      - name: Save deployment evidence and simulator build
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: simulator-review-${{ github.sha }}
+          path: build/simulator-review/
+          retention-days: 30

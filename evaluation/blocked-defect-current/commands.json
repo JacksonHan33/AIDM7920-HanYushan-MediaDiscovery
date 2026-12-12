@@ -1,0 +1,94 @@
+[
+  {
+    "step": "toolchain",
+    "command": [
+      "xcrun",
+      "--sdk",
+      "macosx",
+      "swiftc",
+      "--version"
+    ],
+    "shell_display": "xcrun --sdk macosx swiftc --version",
+    "cwd": "/private/tmp/mood-harbour-reset-regression-7tcu1sei",
+    "started_utc": "2026-12-12T09:15:39.406444+00:00",
+    "finished_utc": "2026-12-12T09:15:39.993156+00:00",
+    "exit_code": 0,
+    "signal": null,
+    "stdout": "toolchain.stdout.txt",
+    "stderr": "toolchain.stderr.txt"
+  },
+  {
+    "step": "regression-compile",
+    "command": [
+      "xcrun",
+      "--sdk",
+      "macosx",
+      "swiftc",
+      "-module-cache-path",
+      "/private/tmp/mood-harbour-reset-regression-7tcu1sei/module-cache",
+      "/private/tmp/mood-harbour-reset-regression-7tcu1sei/Models.swift",
+      "/private/tmp/mood-harbour-reset-regression-7tcu1sei/main.swift",
+      "-o",
+      "/private/tmp/mood-harbour-reset-regression-7tcu1sei/film-result-counts-checks"
+    ],
+    "shell_display": "xcrun --sdk macosx swiftc -module-cache-path /private/tmp/mood-harbour-reset-regression-7tcu1sei/module-cache /private/tmp/mood-harbour-reset-regression-7tcu1sei/Models.swift /private/tmp/mood-harbour-reset-regression-7tcu1sei/main.swift -o /private/tmp/mood-harbour-reset-regression-7tcu1sei/film-result-counts-checks",
+    "cwd": "/private/tmp/mood-harbour-reset-regression-7tcu1sei",
+    "started_utc": "2026-12-12T09:15:39.994000+00:00",
+    "finished_utc": "2026-12-12T09:17:05.738040+00:00",
+    "exit_code": 0,
+    "signal": null,
+    "stdout": "regression-compile.stdout.txt",
+    "stderr": "regression-compile.stderr.txt"
+  },
+  {
+    "step": "regression-test",
+    "command": [
+      "/private/tmp/mood-harbour-reset-regression-7tcu1sei/film-result-counts-checks"
+    ],
+    "shell_display": "/private/tmp/mood-harbour-reset-regression-7tcu1sei/film-result-counts-checks",
+    "cwd": "/private/tmp/mood-harbour-reset-regression-7tcu1sei",
+    "started_utc": "2026-12-12T09:17:05.740300+00:00",
+    "finished_utc": "2026-12-12T09:17:07.161538+00:00",
+    "exit_code": -4,
+    "signal": 4,
+    "stdout": "regression-test.stdout.txt",
+    "stderr": "regression-test.stderr.txt"
+  },
+  {
+    "step": "restored-compile",
+    "command": [
+      "xcrun",
+      "--sdk",
+      "macosx",
+      "swiftc",
+      "-module-cache-path",
+      "/private/tmp/mood-harbour-reset-regression-7tcu1sei/module-cache",
+      "/private/tmp/mood-harbour-reset-regression-7tcu1sei/Models.swift",
+      "/private/tmp/mood-harbour-reset-regression-7tcu1sei/main.swift",
+      "-o",
+      "/private/tmp/mood-harbour-reset-regression-7tcu1sei/film-result-counts-checks"
+    ],
+    "shell_display": "xcrun --sdk macosx swiftc -module-cache-path /private/tmp/mood-harbour-reset-regression-7tcu1sei/module-cache /private/tmp/mood-harbour-reset-regression-7tcu1sei/Models.swift /private/tmp/mood-harbour-reset-regression-7tcu1sei/main.swift -o /private/tmp/mood-harbour-reset-regression-7tcu1sei/film-result-counts-checks",
+    "cwd": "/private/tmp/mood-harbour-reset-regression-7tcu1sei",
+    "started_utc": "2026-12-12T09:17:07.163145+00:00",
+    "finished_utc": "2026-12-12T09:17:09.318787+00:00",
+    "exit_code": 0,
+    "signal": null,
+    "stdout": "restored-compile.stdout.txt",
+    "stderr": "restored-compile.stderr.txt"
+  },
+  {
+    "step": "restored-test",
+    "command": [
+      "/private/tmp/mood-harbour-reset-regression-7tcu1sei/film-result-counts-checks"
+    ],
+    "shell_display": "/private/tmp/mood-harbour-reset-regression-7tcu1sei/film-result-counts-checks",
+    "cwd": "/private/tmp/mood-harbour-reset-regression-7tcu1sei",
+    "started_utc": "2026-12-12T09:17:09.319677+00:00",
+    "finished_utc": "2026-12-12T09:17:09.964405+00:00",
+    "exit_code": 0,
+    "signal": null,
+    "stdout": "restored-test.stdout.txt",
+    "stderr": "restored-test.stderr.txt"
+  }
+]

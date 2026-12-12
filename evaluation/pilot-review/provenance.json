@@ -1,0 +1,33 @@
+{
+  "source_local_file": "User1.docx (student-supplied original retained locally; not republished)",
+  "source_sha256": "301295b04e87a4a7ffa336c7b18d2d5345e346f4e43bf288f9ab77871414448f",
+  "records": 5,
+  "labels": [
+    "P01",
+    "P02",
+    "P03",
+    "P04",
+    "P05"
+  ],
+  "interaction_mode": "Student confirmed all five personally operated the App",
+  "eligibility": "Student confirmed all five aged18+ and voluntarily consented",
+  "amendment": {
+    "original_description": "User2 described as17/high-school year2",
+    "student_correction": "18/high-school year3",
+    "basis": "Explicit student correction in this chat on2026-12-12",
+    "original_file_modified": false
+  },
+  "session_dates": "2026-12-08 through2026-12-11; aggregate window explicitly confirmed by student",
+  "installed_builds": "not verified from supplied feedback",
+  "per_task_attempts_completion_assistance": "not systematically recorded in supplied document",
+  "post_revision_retest": "One returning user actual-App qualitative retest on2026-12-12,version1.0.1build2; see evaluation/provider-visibility/retest-review.json",
+  "analysis_type": "Descriptive qualitative issue coding; no completion rates, efficacy estimates or hypothesis tests",
+  "source_access": "Private local original; GitHub summary omits personal household, financial and health details",
+  "claim_boundary": "Hands-on/adult/consent status student-confirmed; document alone does not independently verify sessions or establish full pilot protocol compliance",
+  "date_window": {
+    "start": "2026-12-08",
+    "end": "2026-12-11",
+    "basis": "Student confirmation in this chat",
+    "per_participant_exact_dates": "not specified; not inferred"
+  }
+}
