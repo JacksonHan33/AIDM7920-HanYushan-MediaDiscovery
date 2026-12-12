@@ -34,6 +34,7 @@ struct FilmLibraryView: View {
         ScrollView {
             LazyVStack(alignment: .leading, spacing: 16) {
                 introduction
+                regionSelector
                 quickFilters
                 HStack(alignment: .firstTextBaseline) {
                     Text("找到 \(matches.count) 部").font(.headline)
@@ -67,7 +68,7 @@ struct FilmLibraryView: View {
                         .buttonStyle(.bordered).frame(maxWidth: .infinity)
                 }
                 ForEach(Array(matches.prefix(session.limit))) { film in
-                    HarbourFilmRow(film: film, reason: reason(for: film),
+                    HarbourFilmRow(film: film, region: session.filter.region, reason: reason(for: film),
                                    isFavorite: favorites.contains(film.id),
                                    open: { selectedFilm = film },
                                    toggleFavorite: { toggleFavorite(film.id) })
@@ -87,6 +88,8 @@ struct FilmLibraryView: View {
                     HarbourFilmSources()
                         .padding(.top, 8)
                     Text("本地片库共 \(films.count) 部；筛选结果不代表全部上映影片。")
+                        .font(.caption).foregroundStyle(HarbourTheme.secondary)
+                    Text("版本 \(Bundle.main.object(forInfoDictionaryKey: "CFBundleShortVersionString") as? String ?? "开发版")（\(Bundle.main.object(forInfoDictionaryKey: "CFBundleVersion") as? String ?? "—")）")
                         .font(.caption).foregroundStyle(HarbourTheme.secondary)
                 }
                 .font(.subheadline).padding(.vertical, 12)
@@ -167,10 +170,48 @@ struct FilmLibraryView: View {
                 HStack {
                     Label(activeFilterCount == 0 ? "详细筛选" : "详细筛选 · \(activeFilterCount) 项", systemImage: "slider.horizontal.3")
                     Spacer()
-                    Text(HarbourFilmCopy.regionName(session.filter.region))
                     Image(systemName: "chevron.down").font(.caption)
                 }.font(.subheadline).padding(.vertical, 8)
             }.buttonStyle(HarbourButtonStyle())
+        }
+    }
+
+    private var regionSelector: some View {
+        VStack(alignment: .leading, spacing: 8) {
+            Menu {
+                Picker("观看地区", selection: Binding(
+                    get: { session.filter.region },
+                    set: { session.selectRegion($0); HarbourTheme.selection() }
+                )) {
+                    ForEach(HarbourFilmCopy.regions, id: \.0) { item in
+                        Text(item.1).tag(item.0)
+                    }
+                }
+            } label: {
+                HStack(alignment: .center, spacing: 12) {
+                    VStack(alignment: .leading, spacing: 4) {
+                        Label("当前观看地区", systemImage: "globe.asia.australia")
+                            .font(.subheadline).foregroundStyle(HarbourTheme.secondary)
+                        Text(HarbourFilmCopy.regionName(session.filter.region))
+                            .font(.title3.weight(.semibold)).foregroundStyle(HarbourTheme.ink)
+                    }
+                    Spacer(minLength: 8)
+                    Label("切换地区", systemImage: "chevron.up.chevron.down")
+                        .font(.subheadline.weight(.semibold)).foregroundStyle(HarbourTheme.accent)
+                        .fixedSize(horizontal: false, vertical: true)
+                }
+                .frame(maxWidth: .infinity, minHeight: 44, alignment: .leading)
+                .padding(16)
+                .background(HarbourTheme.card, in: RoundedRectangle(cornerRadius: 18))
+                .overlay(RoundedRectangle(cornerRadius: 18).stroke(HarbourTheme.accent.opacity(0.2)))
+            }
+            .buttonStyle(HarbourButtonStyle())
+            .accessibilityLabel("当前观看地区")
+            .accessibilityValue(HarbourFilmCopy.regionName(session.filter.region))
+            .accessibilityHint("切换地区，更新影片卡片中的平台记录；保留其他筛选")
+            .accessibilityIdentifier("film.region-selector")
+            Text("片源记录按此地区显示；记录可能缺失或过时，请向平台确认。")
+                .font(.footnote).foregroundStyle(HarbourTheme.secondary)
         }
     }
 
@@ -222,8 +263,8 @@ struct FilmLibraryView: View {
 
 private enum HarbourFilmCopy {
     static let genres = [(35, "喜剧"), (16, "动画"), (10751, "家庭"), (12, "冒险"), (18, "剧情"), (10749, "爱情")]
-    static let regions = [("HK", "香港"), ("US", "美国"), ("GB", "英国"), ("JP", "日本"), ("CN", "中国内地")]
-    static func regionName(_ code: String) -> String { regions.first { $0.0 == code }?.1 ?? code }
+    static let regions = FilmProviderSummary.regions
+    static func regionName(_ code: String) -> String { FilmProviderSummary.regionName(code) }
     static func languageName(_ code: String) -> String {
         let names = ["zh": "普通话", "cn": "粤语", "en": "英语", "ja": "日语", "ko": "韩语", "fr": "法语", "es": "西班牙语", "hi": "印地语"]
         return names[code] ?? Locale(identifier: "zh_CN").localizedString(forLanguageCode: code) ?? code
@@ -347,11 +388,13 @@ private struct HarbourFilmBookmark: View {
 
 private struct HarbourFilmRow: View {
     let film: Film
+    let region: String
     let reason: String
     let isFavorite: Bool
     let open: () -> Void
     let toggleFavorite: () -> Void
     @Environment(\.dynamicTypeSize) private var typeSize
+    private var providerSummary: FilmProviderSummary { FilmProviderSummary(film: film, region: region) }
 
     var body: some View {
         HStack(alignment: .top, spacing: 8) {
@@ -389,6 +432,18 @@ private struct HarbourFilmRow: View {
             Label("\(film.rating, specifier: "%.1f") / 10", systemImage: "star.fill")
                 .font(.caption.weight(.semibold)).foregroundStyle(HarbourTheme.accent).lineLimit(1)
                 .accessibilityLabel("TMDB 评分 \(film.rating, specifier: "%.1f")，满分十分")
+            VStack(alignment: .leading, spacing: 5) {
+                Label(providerSummary.statusText,
+                      systemImage: providerSummary.hasRecords ? "list.bullet.rectangle" : "questionmark.circle")
+                    .font(.subheadline.weight(.semibold))
+                    .foregroundStyle(providerSummary.hasRecords ? HarbourTheme.accent : HarbourTheme.ink)
+                if let platforms = providerSummary.platformText {
+                    Text(platforms).font(.footnote).foregroundStyle(HarbourTheme.ink)
+                }
+                Text(providerSummary.caveat).font(.footnote).foregroundStyle(HarbourTheme.secondary)
+            }
+            .fixedSize(horizontal: false, vertical: true)
+            .accessibilityElement(children: .combine)
             Text(reason).font(.caption).foregroundStyle(HarbourTheme.secondary).lineLimit(2)
         }.multilineTextAlignment(.leading)
     }
@@ -401,8 +456,9 @@ private struct HarbourFilmDetail: View {
     let reason: String
     let isFavorite: Bool
     let toggleFavorite: () -> Void
+    private var providerSummary: FilmProviderSummary { FilmProviderSummary(film: film, region: region) }
     private var watchURL: URL? {
-        guard let link = film.watch[region], let url = URL(string: link),
+        guard let link = film.watch[providerSummary.regionCode], let url = URL(string: link),
               url.scheme == "https", let host = url.host, !host.isEmpty else { return nil }
         return url
     }
@@ -427,6 +483,7 @@ private struct HarbourFilmDetail: View {
                         Label("TMDB 评分 \(film.rating, specifier: "%.1f") / 10", systemImage: "star.fill")
                             .foregroundStyle(HarbourTheme.accent)
                     }
+                    availability
                     HarbourCard {
                         VStack(alignment: .leading, spacing: 10) {
                             Text("为什么出现在这里").font(.headline)
@@ -442,7 +499,6 @@ private struct HarbourFilmDetail: View {
                                 .textSelection(.enabled)
                         }
                     }
-                    availability
                     HarbourCard {
                         VStack(alignment: .leading, spacing: 12) {
                             Text("数据来源与说明").font(.headline)
@@ -462,11 +518,9 @@ private struct HarbourFilmDetail: View {
         HarbourCard {
             VStack(alignment: .leading, spacing: 12) {
                 Text("观看平台 · \(HarbourFilmCopy.regionName(region))").font(.headline)
-                if let names = film.providers[region], !names.isEmpty {
-                    Text("采集时的平台记录：" + names.joined(separator: " · "))
-                } else {
-                    Text("该地区暂无片源记录，不代表一定无法观看。")
-                }
+                Text(providerSummary.statusText).font(.subheadline.weight(.semibold))
+                if let names = providerSummary.platformText { Text(names) }
+                Text(providerSummary.caveat).font(.footnote).foregroundStyle(HarbourTheme.secondary)
                 if let url = watchURL {
                     Link(destination: url) {
                         Label("确认观看平台与价格", systemImage: "arrow.up.right.square")

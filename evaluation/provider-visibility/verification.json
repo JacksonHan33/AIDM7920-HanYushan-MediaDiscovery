@@ -1,0 +1,35 @@
+{
+  "baseline_commit": "6687e9ddb13c6a146aee8152ae443adff8b90846",
+  "new_version": "1.0.1",
+  "new_build": "2",
+  "branch": "codex/provider-region-visibility",
+  "source_sha256": {
+    "product/ios/MoodCheck/Models.swift": "cb7af4f4767a2eb58bbf9aef5fc8228e78a31d7c54537a6438abc9786470ea3a",
+    "product/ios/MoodCheck/FilmBrowsingSession.swift": "014428746b0f521b256b8a1d037fac8f4aff9fd33860f1d868d4a7e7eefb03d2",
+    "product/ios/MoodCheck/FilmLibraryView.swift": "3f729e9934abc1a2589558f13414041876bcf6beb09bc8a82f459253afeb7147",
+    "product/ios/MoodCheck.xcodeproj/project.pbxproj": "43f492b9f75e111b94127207b9621655fe44a5d0ceab69bc75b5e957c2bc61be",
+    "tests/swift/provider_visibility_checks.swift": "18347f44ea40d56eeedaef6abdd2b856f3c437ab6f8bb7c83afa62bc66053320",
+    "scripts/ci/run_swift_checks.py": "85d1af953cdfbf9088d3f9ee097fcaa812fe2d65d6d5a59cb2ce95695ace9e45"
+  },
+  "baseline_checks": {
+    "python_tests": 9,
+    "swift_suites": 9,
+    "status": "passed"
+  },
+  "new_checks": {
+    "python_tests": 9,
+    "swift_suites": 10,
+    "status": "passed",
+    "source_and_built_resources": "passed"
+  },
+  "tdd": "Observed local missing-contract RED then GREEN; full suite passed",
+  "native_build": "Xcode GUI Debug-iphoneos succeeded;1.0.1(2) confirmed in Info.plist",
+  "command_line_release": "failed:CoreSimulator unavailable; no unsigned Release pass claimed",
+  "certificate_chain_shell_verify": "CSSMERR_TP_NOT_TRUSTED; not claimed as independently verified",
+  "review": "Independent static review found no important scoped issues; layout/VoiceOver/device tasks require actual retest",
+  "ui_test": "not performed by agent; student retest pending",
+  "participant_retest_rows": 0,
+  "unrelated_report_and_pilot_files": "Preserved; not included in feature commit",
+  "public_release_or_moodle_submission": false,
+  "worktree": "External worktree creation blocked by sandbox; feature branch in original checkout; no linked worktree created"
+}

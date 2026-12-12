@@ -13,6 +13,7 @@ CASES = [
     ('models', 'tests/swift/main.swift', ['Models.swift'], []),
     ('breathing', 'tests/swift/ui_flow_checks.swift', ['Models.swift', 'BreathingTimeline.swift'], []),
     ('film-session', 'tests/swift/film_session_checks.swift', ['Models.swift', 'FilmBrowsingSession.swift'], []),
+    ('provider-visibility', 'tests/swift/provider_visibility_checks.swift', ['Models.swift', 'FilmBrowsingSession.swift'], []),
     ('desk', 'tests/desk/main.swift', ['DeskGame.swift'], []),
     ('scenes', 'tests/desk/scene_checks.swift', SCENE, []),
     ('stickers', 'tests/desk/sticker_checks.swift', SCENE, []),

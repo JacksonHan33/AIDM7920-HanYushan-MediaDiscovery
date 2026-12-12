@@ -1,0 +1,9 @@
+{
+  "baseline": "6687e9ddb13c6a146aee8152ae443adff8b90846",
+  "red_exit": 1,
+  "red_reason": "Baseline lacks FilmProviderSummary/selectRegion APIs required by new contract",
+  "green": "passed",
+  "scope": "Local regression contract; not a hosted CI blocked-defect run or participant retest",
+  "green_exit": 0,
+  "archive_log_formatting": "Trailing line whitespace removed only; diagnostic content unchanged; raw log retained in ignored build/provider-visibility/red-contract-raw.log"
+}

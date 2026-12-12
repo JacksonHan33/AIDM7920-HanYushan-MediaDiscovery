@@ -12,6 +12,40 @@ struct Film: Codable, Identifiable {
     var releaseDate: String? = nil
     var posterPath: String? = nil
 }
+
+/// Presentation of archived provider records, never a live-playback guarantee.
+struct FilmProviderSummary {
+    static let regions = [("HK", "香港"), ("US", "美国"), ("GB", "英国"), ("JP", "日本"), ("CN", "中国内地")]
+    let regionCode: String
+    let providerNames: [String]
+
+    static func normalizedRegion(_ code: String) -> String {
+        code.trimmingCharacters(in: .whitespacesAndNewlines).uppercased()
+    }
+
+    static func regionName(_ code: String) -> String {
+        let normalized = normalizedRegion(code)
+        return regions.first { $0.0 == normalized }?.1 ?? normalized
+    }
+
+    init(film: Film, region: String) {
+        regionCode = Self.normalizedRegion(region)
+        var seen = Set<String>()
+        providerNames = (film.providers[regionCode] ?? []).compactMap { name in
+            let trimmed = name.trimmingCharacters(in: .whitespacesAndNewlines)
+            return !trimmed.isEmpty && seen.insert(trimmed).inserted ? trimmed : nil
+        }
+    }
+
+    var regionName: String { Self.regionName(regionCode) }
+    var hasRecords: Bool { !providerNames.isEmpty }
+    var statusText: String { "\(regionName) · \(hasRecords ? "有片源记录" : "暂无片源记录")" }
+    var platformText: String? { hasRecords ? "平台记录：" + providerNames.joined(separator: "、") : nil }
+    var caveat: String {
+        hasRecords ? "历史平台记录，当前片源和费用请向平台确认。" : "暂无记录不代表无法观看；请向平台确认。"
+    }
+}
+
 struct FilmFilter {
     var genre: Int?
     var language: String?
@@ -26,7 +60,7 @@ struct FilmFilter {
             (language == nil || film.language == language) &&
             (query.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty || [film.title, film.originalTitle ?? ""].contains(where: { $0.localizedCaseInsensitiveContains(query.trimmingCharacters(in: .whitespacesAndNewlines)) })) &&
             (!excludeIntense || !film.genres.contains(where: { [27, 53, 10752].contains($0) })) &&
-            (!availableOnly || !(film.providers[region] ?? []).isEmpty) &&
+            (!availableOnly || FilmProviderSummary(film: film, region: region).hasRecords) &&
             (!favoritesOnly || favorites.contains(film.id))
         }.sorted { $0.rating == $1.rating ? $0.id < $1.id : $0.rating > $1.rating }
     }
