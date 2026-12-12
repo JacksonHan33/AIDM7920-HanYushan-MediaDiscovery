@@ -1,0 +1,405 @@
+{
+  "as_of": "2026-12-12",
+  "unit": "unique TMDB movie ID in archived bundle",
+  "analysis_mode": "descriptive/exploratory retrospective audit",
+  "sample_flow": {
+    "legacy_unique": 189,
+    "expansion_api_rows": 1400,
+    "expansion_unique": 1399,
+    "expansion_duplicate_rows_removed": 1,
+    "overlap_ids": 88,
+    "legacy_only": 101,
+    "new_to_legacy": 1311,
+    "bundle_unique": 1500,
+    "bundle_reconstruction_exact": true
+  },
+  "provider_scope": {
+    "with_positive_record": 189,
+    "no_positive_record": 1311,
+    "positive_percent": 12.6,
+    "new_titles_provider_enrichment_requested": false
+  },
+  "language": [
+    {
+      "language_raw": "en",
+      "language_normalized": "en",
+      "label": "English",
+      "titles": 298,
+      "catalog_denominator": 1500,
+      "catalog_percent": 19.866666666666667,
+      "with_provider_record": 178
+    },
+    {
+      "language_raw": "es",
+      "language_normalized": "es",
+      "label": "Spanish",
+      "titles": 201,
+      "catalog_denominator": 1500,
+      "catalog_percent": 13.4,
+      "with_provider_record": 4
+    },
+    {
+      "language_raw": "ko",
+      "language_normalized": "ko",
+      "label": "Korean",
+      "titles": 200,
+      "catalog_denominator": 1500,
+      "catalog_percent": 13.333333333333334,
+      "with_provider_record": 1
+    },
+    {
+      "language_raw": "ja",
+      "language_normalized": "ja",
+      "label": "Japanese",
+      "titles": 200,
+      "catalog_denominator": 1500,
+      "catalog_percent": 13.333333333333334,
+      "with_provider_record": 3
+    },
+    {
+      "language_raw": "zh",
+      "language_normalized": "zh",
+      "label": "Chinese (zh)",
+      "titles": 200,
+      "catalog_denominator": 1500,
+      "catalog_percent": 13.333333333333334,
+      "with_provider_record": 2
+    },
+    {
+      "language_raw": "cn",
+      "language_normalized": "yue",
+      "label": "Cantonese (legacy cn)",
+      "titles": 200,
+      "catalog_denominator": 1500,
+      "catalog_percent": 13.333333333333334,
+      "with_provider_record": 0
+    },
+    {
+      "language_raw": "fr",
+      "language_normalized": "fr",
+      "label": "French",
+      "titles": 200,
+      "catalog_denominator": 1500,
+      "catalog_percent": 13.333333333333334,
+      "with_provider_record": 0
+    },
+    {
+      "language_raw": "hi",
+      "language_normalized": "hi",
+      "label": "Hindi",
+      "titles": 1,
+      "catalog_denominator": 1500,
+      "catalog_percent": 0.06666666666666667,
+      "with_provider_record": 1
+    }
+  ],
+  "genre_multi_label": [
+    {
+      "genre_id": 18,
+      "genre_label": "Drama",
+      "titles": 677,
+      "catalog_denominator": 1500,
+      "catalog_percent": 45.13333333333333,
+      "multi_label": true
+    },
+    {
+      "genre_id": 28,
+      "genre_label": "Action",
+      "titles": 570,
+      "catalog_denominator": 1500,
+      "catalog_percent": 38.0,
+      "multi_label": true
+    },
+    {
+      "genre_id": 35,
+      "genre_label": "Comedy",
+      "titles": 373,
+      "catalog_denominator": 1500,
+      "catalog_percent": 24.866666666666667,
+      "multi_label": true
+    },
+    {
+      "genre_id": 53,
+      "genre_label": "Thriller",
+      "titles": 362,
+      "catalog_denominator": 1500,
+      "catalog_percent": 24.133333333333333,
+      "multi_label": true
+    },
+    {
+      "genre_id": 12,
+      "genre_label": "Adventure",
+      "titles": 334,
+      "catalog_denominator": 1500,
+      "catalog_percent": 22.266666666666666,
+      "multi_label": true
+    },
+    {
+      "genre_id": 16,
+      "genre_label": "Animation",
+      "titles": 262,
+      "catalog_denominator": 1500,
+      "catalog_percent": 17.466666666666665,
+      "multi_label": true
+    },
+    {
+      "genre_id": 14,
+      "genre_label": "Fantasy",
+      "titles": 262,
+      "catalog_denominator": 1500,
+      "catalog_percent": 17.466666666666665,
+      "multi_label": true
+    },
+    {
+      "genre_id": 10749,
+      "genre_label": "Romance",
+      "titles": 243,
+      "catalog_denominator": 1500,
+      "catalog_percent": 16.2,
+      "multi_label": true
+    },
+    {
+      "genre_id": 80,
+      "genre_label": "Crime",
+      "titles": 239,
+      "catalog_denominator": 1500,
+      "catalog_percent": 15.933333333333334,
+      "multi_label": true
+    },
+    {
+      "genre_id": 878,
+      "genre_label": "Science fiction",
+      "titles": 175,
+      "catalog_denominator": 1500,
+      "catalog_percent": 11.666666666666666,
+      "multi_label": true
+    },
+    {
+      "genre_id": 27,
+      "genre_label": "Horror",
+      "titles": 162,
+      "catalog_denominator": 1500,
+      "catalog_percent": 10.8,
+      "multi_label": true
+    },
+    {
+      "genre_id": 10751,
+      "genre_label": "Family",
+      "titles": 141,
+      "catalog_denominator": 1500,
+      "catalog_percent": 9.4,
+      "multi_label": true
+    },
+    {
+      "genre_id": 9648,
+      "genre_label": "Mystery",
+      "titles": 112,
+      "catalog_denominator": 1500,
+      "catalog_percent": 7.466666666666667,
+      "multi_label": true
+    },
+    {
+      "genre_id": 36,
+      "genre_label": "History",
+      "titles": 90,
+      "catalog_denominator": 1500,
+      "catalog_percent": 6.0,
+      "multi_label": true
+    },
+    {
+      "genre_id": 10752,
+      "genre_label": "War",
+      "titles": 56,
+      "catalog_denominator": 1500,
+      "catalog_percent": 3.7333333333333334,
+      "multi_label": true
+    },
+    {
+      "genre_id": 10402,
+      "genre_label": "Music",
+      "titles": 27,
+      "catalog_denominator": 1500,
+      "catalog_percent": 1.8,
+      "multi_label": true
+    },
+    {
+      "genre_id": 99,
+      "genre_label": "Documentary",
+      "titles": 18,
+      "catalog_denominator": 1500,
+      "catalog_percent": 1.2,
+      "multi_label": true
+    },
+    {
+      "genre_id": 37,
+      "genre_label": "Western",
+      "titles": 4,
+      "catalog_denominator": 1500,
+      "catalog_percent": 0.26666666666666666,
+      "multi_label": true
+    },
+    {
+      "genre_id": 10770,
+      "genre_label": "TV movie",
+      "titles": 4,
+      "catalog_denominator": 1500,
+      "catalog_percent": 0.26666666666666666,
+      "multi_label": true
+    }
+  ],
+  "region": [
+    {
+      "region": "US",
+      "region_label": "United States",
+      "positive_titles": 188,
+      "full_catalog_denominator": 1500,
+      "full_catalog_percent": 12.533333333333333,
+      "historical_subset_denominator": 189,
+      "historical_subset_percent": 99.47089947089947,
+      "missing_is_unavailable": false
+    },
+    {
+      "region": "GB",
+      "region_label": "United Kingdom",
+      "positive_titles": 188,
+      "full_catalog_denominator": 1500,
+      "full_catalog_percent": 12.533333333333333,
+      "historical_subset_denominator": 189,
+      "historical_subset_percent": 99.47089947089947,
+      "missing_is_unavailable": false
+    },
+    {
+      "region": "HK",
+      "region_label": "Hong Kong",
+      "positive_titles": 168,
+      "full_catalog_denominator": 1500,
+      "full_catalog_percent": 11.2,
+      "historical_subset_denominator": 189,
+      "historical_subset_percent": 88.88888888888889,
+      "missing_is_unavailable": false
+    },
+    {
+      "region": "JP",
+      "region_label": "Japan",
+      "positive_titles": 164,
+      "full_catalog_denominator": 1500,
+      "full_catalog_percent": 10.933333333333334,
+      "historical_subset_denominator": 189,
+      "historical_subset_percent": 86.77248677248677,
+      "missing_is_unavailable": false
+    },
+    {
+      "region": "CN",
+      "region_label": "Mainland China",
+      "positive_titles": 0,
+      "full_catalog_denominator": 1500,
+      "full_catalog_percent": 0.0,
+      "historical_subset_denominator": 189,
+      "historical_subset_percent": 0.0,
+      "missing_is_unavailable": false
+    }
+  ],
+  "missing": [
+    {
+      "field": "title",
+      "missing_titles": 0,
+      "catalog_denominator": 1500,
+      "missing_percent": 0.0
+    },
+    {
+      "field": "originalTitle",
+      "missing_titles": 0,
+      "catalog_denominator": 1500,
+      "missing_percent": 0.0
+    },
+    {
+      "field": "overview",
+      "missing_titles": 64,
+      "catalog_denominator": 1500,
+      "missing_percent": 4.266666666666667
+    },
+    {
+      "field": "releaseDate",
+      "missing_titles": 0,
+      "catalog_denominator": 1500,
+      "missing_percent": 0.0
+    },
+    {
+      "field": "posterPath",
+      "missing_titles": 1,
+      "catalog_denominator": 1500,
+      "missing_percent": 0.06666666666666667
+    },
+    {
+      "field": "language",
+      "missing_titles": 0,
+      "catalog_denominator": 1500,
+      "missing_percent": 0.0
+    },
+    {
+      "field": "genres",
+      "missing_titles": 2,
+      "catalog_denominator": 1500,
+      "missing_percent": 0.13333333333333333
+    }
+  ],
+  "invalid": {},
+  "release_after_as_of": 2,
+  "rating": {
+    "all_recorded_numeric_including_unrated": {
+      "n": 1500,
+      "mean": 6.975202,
+      "sd_sample": 1.1513075641493509,
+      "median": 7.1370000000000005,
+      "q1": 6.5,
+      "q3": 7.664,
+      "iqr": 1.1639999999999997,
+      "min": 0.0,
+      "max": 10.0
+    },
+    "rated_only": {
+      "n": 1486,
+      "mean": 7.040917227456259,
+      "sd_sample": 0.9354135090294196,
+      "median": 7.1465,
+      "q1": 6.5,
+      "q3": 7.67025,
+      "iqr": 1.1702500000000002,
+      "min": 1.0,
+      "max": 10.0
+    },
+    "sensitivity_votes_ge_50": {
+      "n": 1276,
+      "mean": 7.159695141065831,
+      "sd_sample": 0.7676580705383399,
+      "median": 7.2115,
+      "q1": 6.67775,
+      "q3": 7.70225,
+      "iqr": 1.0245000000000006,
+      "min": 4.028,
+      "max": 9.077
+    },
+    "unrated_zero_vote_titles": 14,
+    "fewer_than_10_votes": 90,
+    "fewer_than_50_votes": 224,
+    "high_score_ge_9": 8,
+    "high_score_ge_9_and_votes_lt_10": 5
+  },
+  "not_collected": [
+    "production_country",
+    "runtime_minutes",
+    "age_classification",
+    "validated_mood_label",
+    "personal_preference",
+    "current_playability"
+  ],
+  "limitations": [
+    "Convenience/popularity and quota selected cohorts, not a probability sample",
+    "Legacy subset retained only titles with entries in at least two selected regions; provider coverage is selected upward",
+    "Provider archive and metadata snapshots have different dates; no real-time availability check",
+    "No positive provider record means unknown, not unavailable",
+    "Original language is not production country; legacy cn is analyzed as Cantonese/yue without altering source",
+    "Genres are not validated emotion or therapeutic labels",
+    "No catalog inferential p values, confidence intervals or profitability/efficacy conclusions are justified"
+  ]
+}

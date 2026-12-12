@@ -1,0 +1,5 @@
+Analysis Python: 3.12.8
+Pandas verification: 3.0.6
+Full Phase1 sensitivity versions: phase1-reuse.json
+Workbook engine: configured @oai/artifact-tool, local formula engine and rendered previews; no live Excel check
+PDF: bundled ReportLab; navigator verified with bundled pypdf; software render via macOS PDFKit

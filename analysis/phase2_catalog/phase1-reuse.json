@@ -1,0 +1,241 @@
+{
+  "audit": "Bounded Phase1 reuse audit; frozen inputs unchanged",
+  "software": {
+    "python": "3.12.8",
+    "numpy": "2.5.4",
+    "scipy": "1.18.1"
+  },
+  "inputs": [
+    {
+      "path": "data/raw/survey_raw_google_form.csv",
+      "sha256": "82590bea051317cbcde556930809e8b60aec4d94360d02549784c50c6136af38"
+    },
+    {
+      "path": "data/cleaned/survey.csv",
+      "sha256": "82590bea051317cbcde556930809e8b60aec4d94360d02549784c50c6136af38"
+    },
+    {
+      "path": "analysis/results.json",
+      "sha256": "51775c71f33f08f8a165cf81d9d7868fb27ec3e55c7d4315b8750f9e23dfb89d"
+    }
+  ],
+  "script_sha256": "d4c2ad713c0572d94d090cf28247fb5270262fa024abbbc949ba092a3e5a4dc6",
+  "source_comparison": {
+    "raw_rows": 31,
+    "cleaned_rows": 31,
+    "stripped_headers_equal": true,
+    "csv_cell_values_equal": true
+  },
+  "schema": {
+    "matching": "stripped header text with optional numeric duplicate suffix; occurrence order",
+    "prototype_headers": [
+      "Which prototype did you just use?",
+      "Which prototype did you just use?"
+    ],
+    "time_headers": [
+      "Paste here the time (in seconds) shown on the final \"You picked\" screen",
+      "Paste here the time (in seconds) shown on the final \"You picked\" screen"
+    ],
+    "transparency_headers": [
+      "The system clearly explained why it recommended this title.",
+      "The system clearly explained why it recommended this title."
+    ]
+  },
+  "analysis_rules": {
+    "legacy": "First label containing VibePick maps first block to VP; otherwise second block to VP. Second label ignored. Retain both float-parsed times >0 for all outcomes.",
+    "label_consistent": "Both labels recognized and different; first-label mapping then unambiguous at label level, not proof of exposure.",
+    "sensitivities": "Exploratory only, not replacements for the frozen analysis or independent confirmation.",
+    "ci": "Unadjusted two-sided 95% Student-t interval for mean within-row VP-minus-MF difference."
+  },
+  "sample_flow": {
+    "all_rows": 31,
+    "legacy_retained": 28,
+    "timing_excluded": 3,
+    "same_label_all": 6,
+    "same_label_retained": 5,
+    "unrecognized_label_rows": 0,
+    "prototype_label_pairs": {
+      "VibePick (chat) -> MoodFlix (filter)": 16,
+      "VibePick (chat) -> VibePick (chat)": 5,
+      "MoodFlix (filter) -> MoodFlix (filter)": 1,
+      "MoodFlix (filter) -> VibePick (chat)": 9
+    },
+    "timing_exclusion_type_pairs": {
+      "missing_or_nonnumeric / missing_or_nonnumeric": 2,
+      "missing_or_nonnumeric / numeric_positive": 1
+    },
+    "excluded_time_tokens_counts": {
+      "no": 1,
+      "5h": 1,
+      "5s": 2,
+      "2 seconds": 1
+    }
+  },
+  "transparency": {
+    "legacy_time_valid_assumed_opposite": {
+      "n": 28,
+      "vp_mean": 5.0,
+      "mf_mean": 4.321428571428571,
+      "vp_sd": 1.2171612389003692,
+      "mf_sd": 1.0202966681339753,
+      "diff_mean_vp_minus_mf": 0.6785714285714286,
+      "diff_sd": 1.5408889072021463,
+      "diff_ci95": [
+        0.08107708564485416,
+        1.276065771498003
+      ],
+      "paired_t": 2.3302539701628255,
+      "df": 27,
+      "p_two_sided_nominal": 0.02751221700308607,
+      "cohens_dz": 0.44037660690512587,
+      "wilcoxon": {
+        "statistic": 36.5,
+        "p_two_sided_nominal": 0.015888172849758037,
+        "method_requested": "auto",
+        "zero_method": "wilcox",
+        "continuity_correction": false,
+        "note": "SciPy chooses method; ties/zeros and version can affect p-values."
+      },
+      "differences": {
+        "positive": 15,
+        "zero": 9,
+        "negative": 4
+      }
+    },
+    "exploratory_label_consistent_time_valid": {
+      "n": 23,
+      "vp_mean": 5.217391304347826,
+      "mf_mean": 4.3478260869565215,
+      "vp_sd": 1.166054799083818,
+      "mf_sd": 1.027295463038481,
+      "diff_mean_vp_minus_mf": 0.8695652173913043,
+      "diff_sd": 1.6321861476416717,
+      "diff_ci95": [
+        0.16375499929966986,
+        1.5753754354829388
+      ],
+      "paired_t": 2.5550322720034724,
+      "df": 22,
+      "p_two_sided_nominal": 0.01805198887476413,
+      "cohens_dz": 0.5327610570937205,
+      "wilcoxon": {
+        "statistic": 28.5,
+        "p_two_sided_nominal": 0.01120778037789134,
+        "method_requested": "auto",
+        "zero_method": "wilcox",
+        "continuity_correction": false,
+        "note": "SciPy chooses method; ties/zeros and version can affect p-values."
+      },
+      "differences": {
+        "positive": 15,
+        "zero": 5,
+        "negative": 3
+      }
+    },
+    "exploratory_all_label_consistent": {
+      "n": 25,
+      "vp_mean": 5.16,
+      "mf_mean": 4.32,
+      "vp_sd": 1.1430952132988166,
+      "mf_sd": 0.9882644720249062,
+      "diff_mean_vp_minus_mf": 0.84,
+      "diff_sd": 1.572683481611393,
+      "diff_ci95": [
+        0.19082816488121845,
+        1.4891718351187815
+      ],
+      "paired_t": 2.6705945914155733,
+      "df": 24,
+      "p_two_sided_nominal": 0.013377116966916363,
+      "cohens_dz": 0.5341189182831148,
+      "wilcoxon": {
+        "statistic": 30.5,
+        "p_two_sided_nominal": 0.007841834398149174,
+        "method_requested": "auto",
+        "zero_method": "wilcox",
+        "continuity_correction": false,
+        "note": "SciPy chooses method; ties/zeros and version can affect p-values."
+      },
+      "differences": {
+        "positive": 16,
+        "zero": 6,
+        "negative": 3
+      }
+    }
+  },
+  "published_reconstruction_checks": {
+    "n": true,
+    "vp_mean": true,
+    "mf_mean": true,
+    "diff_mean_vp_minus_mf": true,
+    "paired_t": true,
+    "p_two_sided_nominal": true,
+    "cohens_dz": true,
+    "wilcoxon_p": true
+  },
+  "aggregates": {
+    "painpoints": {
+      "Don't know what's new": {
+        "n": 5,
+        "denominator": 31,
+        "percent": 16.129032258064516
+      },
+      "Don't know which service has the movie": {
+        "n": 9,
+        "denominator": 31,
+        "percent": 29.03225806451613
+      },
+      "Other": {
+        "n": 2,
+        "denominator": 31,
+        "percent": 6.451612903225806
+      },
+      "Recommendations are bad": {
+        "n": 9,
+        "denominator": 31,
+        "percent": 29.03225806451613
+      },
+      "Too many services to check one by one": {
+        "n": 6,
+        "denominator": 31,
+        "percent": 19.35483870967742
+      }
+    },
+    "preference": {
+      "Hard to say": {
+        "n": 11,
+        "denominator": 31,
+        "percent": 35.483870967741936
+      },
+      "MoodFlix": {
+        "n": 11,
+        "denominator": 31,
+        "percent": 35.483870967741936
+      },
+      "VibePick": {
+        "n": 9,
+        "denominator": 31,
+        "percent": 29.03225806451613
+      }
+    },
+    "first_prototype_all": {
+      "VibePick (chat)": 21,
+      "MoodFlix (filter)": 10
+    },
+    "first_prototype_legacy_retained": {
+      "VibePick (chat)": 18,
+      "MoodFlix (filter)": 10
+    }
+  },
+  "reuse_limits": [
+    "Single 1–7 self-report explanation-clarity item, not a validated multi-item transparency score established here.",
+    "Legacy attribution is unresolved for same-label rows; row pairing does not establish completed exposure or unique participants.",
+    "Timing exclusions are parsed from strings, not assumed zero/negative; timing validity filters transparency too.",
+    "All p-values and intervals are nominal/unadjusted; multiple outcomes and sensitivities create multiplicity. No independent replication.",
+    "Order is imbalanced; no order/carryover adjustment. Prototype packages do not isolate explanation wording.",
+    "No preregistration timing or recruitment verification; no participant identity or recruitment channel inferred.",
+    "No evidence here proves native app benefit, stress reduction, clinical effects, retention or benefit of breathing/decoration/health integration.",
+    "Old reference 3 remains excluded unless independently verified; this script performs no literature verification."
+  ],
+  "privacy": "Aggregate outputs only; no participant IDs, timestamps or free-text responses. No private device data accessed."
+}

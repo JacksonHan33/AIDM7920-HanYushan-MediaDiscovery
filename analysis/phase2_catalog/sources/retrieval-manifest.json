@@ -1,0 +1,60 @@
+{
+  "review_date": "2026-12-12",
+  "resources": [
+    {
+      "retrieved_resource": "pu2011.json",
+      "sha256": "698759c7cbb4b6597012e285e085fea72addf14b3f9fc5a74aff82a22c63b68f",
+      "bytes": 8514,
+      "storage": "Local temporary verification copy; full texts not republished"
+    },
+    {
+      "retrieved_resource": "netflix2015.json",
+      "sha256": "6210c38afacc2b3e714268a2d50b76e4b51955556a2e18ee77a99555aa341f62",
+      "bytes": 7585,
+      "storage": "Local temporary verification copy; full texts not republished"
+    },
+    {
+      "retrieved_resource": "survey2005.json",
+      "sha256": "2407f6981542a9bb45429d9bbf56bf5b31c3cfc14419d18573f005139d08ae16",
+      "bytes": 15435,
+      "storage": "Local temporary verification copy; full texts not republished"
+    },
+    {
+      "retrieved_resource": "breathing2023.json",
+      "sha256": "c873bfa6cb0394c0afe2baa10bb209c6ca5341f1c359ea43359e5f8e3f17eb31",
+      "bytes": 24435,
+      "storage": "Local temporary verification copy; full texts not republished"
+    },
+    {
+      "retrieved_resource": "sdt2006.json",
+      "sha256": "2c49ab8ac7290bf4c0a84d955a506045d521d4d47fd5a994fffe6c3147adfc1b",
+      "bytes": 16625,
+      "storage": "Local temporary verification copy; full texts not republished"
+    },
+    {
+      "retrieved_resource": "choice2010.json",
+      "sha256": "c0076f2448164c02e77704bd17099bb712e985dccd4be06c0c5a9d7a081d209c",
+      "bytes": 21159,
+      "storage": "Local temporary verification copy; full texts not republished"
+    },
+    {
+      "retrieved_resource": "breathing-fulltext.xml",
+      "sha256": "339c955f8f9f894c91beb40718284bf31522f1ab9672c398759581afb50e78e3",
+      "bytes": 137554,
+      "storage": "Local temporary verification copy; full texts not republished"
+    },
+    {
+      "retrieved_resource": "choice2010.pdf",
+      "sha256": "38838cd013ff6eef376ca5c84e8f5617ff4bcd233919540fec97e39ef60dcf04",
+      "bytes": 380769,
+      "storage": "Local temporary verification copy; full texts not republished"
+    },
+    {
+      "retrieved_resource": "apple-sdnn.json",
+      "sha256": "1f2970b0f92d2bb51b192b73ca442a8b9d6edd6700a6acdad674500584481d4a",
+      "bytes": 35589,
+      "storage": "Local temporary verification copy; full texts not republished"
+    }
+  ],
+  "public_metadata": "references.json contains primary URLs, verification method and bounded paraphrases"
+}

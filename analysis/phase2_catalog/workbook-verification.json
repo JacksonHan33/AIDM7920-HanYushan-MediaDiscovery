@@ -1,0 +1,16 @@
+{
+  "summary_values": [
+    1500,
+    189,
+    1399,
+    189,
+    0.126,
+    14,
+    64,
+    1,
+    2
+  ],
+  "expected_counts_reconciled": true,
+  "engine": "artifact-tool",
+  "note": "Formula-engine checks and rendered previews; no live Microsoft Excel session used."
+}

@@ -1,0 +1,399 @@
+{
+  "input_files": [
+    {
+      "path": "data/pilot/tmdb_market_200.json",
+      "sha256": "27a9e7b9556627b154ca95a9f755e5843354dbb5c0ca8cb2ff29dce9058078fc",
+      "bytes": 1375930
+    },
+    {
+      "path": "data/phase2/tmdb_catalog.json",
+      "sha256": "1f4a00164ae648691547a2ac0a66e80e5e13a9bc176d82b68219606deb711726",
+      "bytes": 1513015
+    },
+    {
+      "path": "data/phase2/tmdb_catalog.manifest.json",
+      "sha256": "0d5bd4b5d88bbbed594486050e7705a2db92eb7f183f5629cd8ff1506177a8f4",
+      "bytes": 5805
+    },
+    {
+      "path": "product/ios/MoodCheck/films.json",
+      "sha256": "13b3804588b1507d6c0945efddf8eb4f0d289680d8898e76b030c2cd43fc6be1",
+      "bytes": 1493777
+    }
+  ],
+  "script": {
+    "path": "analysis/scripts/audit_current_catalog.py",
+    "sha256": "30212f9dbfa65e231c8a461b8597d021eaa9af67cead3d5c75b95179d51c7b55"
+  },
+  "acquisition_retrieved_at_utc": "2026-11-20T02:20:55.511327+00:00",
+  "acquisition": {
+    "retrieved_at_utc": "2026-11-20T02:20:55.511327+00:00",
+    "source": "https://api.themoviedb.org/3",
+    "display_language": "zh-CN",
+    "cohorts": [
+      {
+        "language": "zh",
+        "page": 1,
+        "retrieved": 20
+      },
+      {
+        "language": "zh",
+        "page": 2,
+        "retrieved": 20
+      },
+      {
+        "language": "zh",
+        "page": 3,
+        "retrieved": 20
+      },
+      {
+        "language": "zh",
+        "page": 4,
+        "retrieved": 20
+      },
+      {
+        "language": "zh",
+        "page": 5,
+        "retrieved": 20
+      },
+      {
+        "language": "zh",
+        "page": 6,
+        "retrieved": 20
+      },
+      {
+        "language": "zh",
+        "page": 7,
+        "retrieved": 20
+      },
+      {
+        "language": "zh",
+        "page": 8,
+        "retrieved": 20
+      },
+      {
+        "language": "zh",
+        "page": 9,
+        "retrieved": 20
+      },
+      {
+        "language": "zh",
+        "page": 10,
+        "retrieved": 20
+      },
+      {
+        "language": "cn",
+        "page": 1,
+        "retrieved": 20
+      },
+      {
+        "language": "cn",
+        "page": 2,
+        "retrieved": 20
+      },
+      {
+        "language": "cn",
+        "page": 3,
+        "retrieved": 20
+      },
+      {
+        "language": "cn",
+        "page": 4,
+        "retrieved": 20
+      },
+      {
+        "language": "cn",
+        "page": 5,
+        "retrieved": 20
+      },
+      {
+        "language": "cn",
+        "page": 6,
+        "retrieved": 20
+      },
+      {
+        "language": "cn",
+        "page": 7,
+        "retrieved": 20
+      },
+      {
+        "language": "cn",
+        "page": 8,
+        "retrieved": 20
+      },
+      {
+        "language": "cn",
+        "page": 9,
+        "retrieved": 20
+      },
+      {
+        "language": "cn",
+        "page": 10,
+        "retrieved": 20
+      },
+      {
+        "language": "en",
+        "page": 1,
+        "retrieved": 20
+      },
+      {
+        "language": "en",
+        "page": 2,
+        "retrieved": 20
+      },
+      {
+        "language": "en",
+        "page": 3,
+        "retrieved": 20
+      },
+      {
+        "language": "en",
+        "page": 4,
+        "retrieved": 20
+      },
+      {
+        "language": "en",
+        "page": 5,
+        "retrieved": 20
+      },
+      {
+        "language": "en",
+        "page": 6,
+        "retrieved": 20
+      },
+      {
+        "language": "en",
+        "page": 7,
+        "retrieved": 20
+      },
+      {
+        "language": "en",
+        "page": 8,
+        "retrieved": 20
+      },
+      {
+        "language": "en",
+        "page": 9,
+        "retrieved": 20
+      },
+      {
+        "language": "en",
+        "page": 10,
+        "retrieved": 20
+      },
+      {
+        "language": "ja",
+        "page": 1,
+        "retrieved": 20
+      },
+      {
+        "language": "ja",
+        "page": 2,
+        "retrieved": 20
+      },
+      {
+        "language": "ja",
+        "page": 3,
+        "retrieved": 20
+      },
+      {
+        "language": "ja",
+        "page": 4,
+        "retrieved": 20
+      },
+      {
+        "language": "ja",
+        "page": 5,
+        "retrieved": 20
+      },
+      {
+        "language": "ja",
+        "page": 6,
+        "retrieved": 20
+      },
+      {
+        "language": "ja",
+        "page": 7,
+        "retrieved": 20
+      },
+      {
+        "language": "ja",
+        "page": 8,
+        "retrieved": 20
+      },
+      {
+        "language": "ja",
+        "page": 9,
+        "retrieved": 20
+      },
+      {
+        "language": "ja",
+        "page": 10,
+        "retrieved": 20
+      },
+      {
+        "language": "ko",
+        "page": 1,
+        "retrieved": 20
+      },
+      {
+        "language": "ko",
+        "page": 2,
+        "retrieved": 20
+      },
+      {
+        "language": "ko",
+        "page": 3,
+        "retrieved": 20
+      },
+      {
+        "language": "ko",
+        "page": 4,
+        "retrieved": 20
+      },
+      {
+        "language": "ko",
+        "page": 5,
+        "retrieved": 20
+      },
+      {
+        "language": "ko",
+        "page": 6,
+        "retrieved": 20
+      },
+      {
+        "language": "ko",
+        "page": 7,
+        "retrieved": 20
+      },
+      {
+        "language": "ko",
+        "page": 8,
+        "retrieved": 20
+      },
+      {
+        "language": "ko",
+        "page": 9,
+        "retrieved": 20
+      },
+      {
+        "language": "ko",
+        "page": 10,
+        "retrieved": 20
+      },
+      {
+        "language": "fr",
+        "page": 1,
+        "retrieved": 20
+      },
+      {
+        "language": "fr",
+        "page": 2,
+        "retrieved": 20
+      },
+      {
+        "language": "fr",
+        "page": 3,
+        "retrieved": 20
+      },
+      {
+        "language": "fr",
+        "page": 4,
+        "retrieved": 20
+      },
+      {
+        "language": "fr",
+        "page": 5,
+        "retrieved": 20
+      },
+      {
+        "language": "fr",
+        "page": 6,
+        "retrieved": 20
+      },
+      {
+        "language": "fr",
+        "page": 7,
+        "retrieved": 20
+      },
+      {
+        "language": "fr",
+        "page": 8,
+        "retrieved": 20
+      },
+      {
+        "language": "fr",
+        "page": 9,
+        "retrieved": 20
+      },
+      {
+        "language": "fr",
+        "page": 10,
+        "retrieved": 20
+      },
+      {
+        "language": "es",
+        "page": 1,
+        "retrieved": 20
+      },
+      {
+        "language": "es",
+        "page": 2,
+        "retrieved": 20
+      },
+      {
+        "language": "es",
+        "page": 3,
+        "retrieved": 20
+      },
+      {
+        "language": "es",
+        "page": 4,
+        "retrieved": 20
+      },
+      {
+        "language": "es",
+        "page": 5,
+        "retrieved": 20
+      },
+      {
+        "language": "es",
+        "page": 6,
+        "retrieved": 20
+      },
+      {
+        "language": "es",
+        "page": 7,
+        "retrieved": 20
+      },
+      {
+        "language": "es",
+        "page": 8,
+        "retrieved": 20
+      },
+      {
+        "language": "es",
+        "page": 9,
+        "retrieved": 20
+      },
+      {
+        "language": "es",
+        "page": 10,
+        "retrieved": 20
+      }
+    ],
+    "retrieved_rows": 1400,
+    "unique_movies": 1399,
+    "providers_requested": false,
+    "limitations": [
+      "Popularity-selected language cohorts, not representative market sample",
+      "Language does not establish country",
+      "Missing provider record does not establish unavailability",
+      "No Douban data acquired"
+    ]
+  },
+  "merge_rule": "Expanded metadata wins by TMDB ID; provider dictionaries merge legacy then expansion; exact equality to bundle asserted",
+  "legacy_sampling_rule": "data-scripts/expand_pilot.py kept titles with provider-region entries in >=2 of US,GB,HK,CN,JP",
+  "legacy_exact_retrieval_time": "not present in input records; no date imputed",
+  "immutability": "All input JSON files read only; original Phase1 results and tags preserved"
+}

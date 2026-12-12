@@ -31,3 +31,6 @@ mood-harbour-sticker-desk-v2.json
 
 # Reproducible CI output (uploaded as Actions artifacts)
 /build/
+
+# Generated workbook inspection sidecar
+/analysis/phase2_catalog/*.inspect.ndjson

@@ -1,0 +1,6 @@
+﻿region,region_label,positive_titles,full_catalog_denominator,full_catalog_percent,historical_subset_denominator,historical_subset_percent,missing_is_unavailable
+US,United States,188,1500,12.533333333333333,189,99.47089947089947,False
+GB,United Kingdom,188,1500,12.533333333333333,189,99.47089947089947,False
+HK,Hong Kong,168,1500,11.2,189,88.88888888888889,False
+JP,Japan,164,1500,10.933333333333334,189,86.77248677248677,False
+CN,Mainland China,0,1500,0.0,189,0.0,False

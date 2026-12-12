@@ -1,0 +1,58 @@
+{
+  "analysis_id": "Phase2-catalog-1500",
+  "mode": "descriptive",
+  "state": "complete",
+  "stages": {
+    "question_plan": {
+      "status": "done",
+      "evidence": [
+        "plan.md"
+      ]
+    },
+    "provenance": {
+      "status": "done",
+      "evidence": [
+        "provenance.json",
+        "sources/references.json"
+      ]
+    },
+    "audit_descriptives": {
+      "status": "done",
+      "evidence": [
+        "audit.json",
+        "tables/catalog.csv",
+        "tables/title_region.csv",
+        "tables/regions.csv",
+        "figures/languages.png",
+        "figures/provider-coverage.png"
+      ]
+    },
+    "preconditions": {
+      "status": "done",
+      "evidence": [
+        "plan.md",
+        "README.md"
+      ]
+    },
+    "fit_diagnostics": {
+      "status": "not_applicable",
+      "note": "Finite selected-catalog descriptive audit; no statistical model or inferential catalog test fitted."
+    },
+    "results": {
+      "status": "done",
+      "evidence": [
+        "Mood-Harbour-Catalog-Evidence.pdf",
+        "Mood-Harbour-Catalog-Codebook.xlsx",
+        "codebook.csv"
+      ]
+    },
+    "verification": {
+      "status": "done",
+      "evidence": [
+        "verification.txt",
+        "software.txt",
+        "workbook-verification.json"
+      ]
+    }
+  }
+}

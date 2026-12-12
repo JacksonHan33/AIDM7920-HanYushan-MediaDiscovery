@@ -1,0 +1,184 @@
+[
+  {
+    "id": "pu_chen_hu_2011",
+    "title": "A user-centric evaluation framework for recommender systems",
+    "authors": [
+      "Pearl Pu",
+      "Li Chen",
+      "Rong Hu"
+    ],
+    "year": 2011,
+    "doi": "10.1145/2043932.2043962",
+    "url": "https://doi.org/10.1145/2043932.2043962",
+    "verification_basis": "metadata_only: supplied Crossref DOI registration snapshot pu2011.json; publisher page returned HTTP 403. No primary abstract or full text read.",
+    "verified_claim": "Identity, authors, year and title verified: the work presents a user-centric evaluation framework for recommender systems.",
+    "limitation": "No specific questionnaire items, explanation benefits, effect sizes, or validated Mood Harbour evaluation instrument verified. Metadata alone cannot support causal claims.",
+    "feature_use": "Bibliographic pointer for user-centric evaluation; explanation quality and perceived usefulness remain proposed evaluation dimensions to verify against the paper before claiming adoption of its framework.",
+    "reference_type": "research",
+    "verified_on": "2026-12-12",
+    "primary_urls": []
+  },
+  {
+    "id": "gomez_uribe_hunt_2015",
+    "title": "The Netflix Recommender System",
+    "authors": [
+      "Carlos A. Gomez-Uribe",
+      "Neil Hunt"
+    ],
+    "year": 2015,
+    "doi": "10.1145/2843948",
+    "url": "https://doi.org/10.1145/2843948",
+    "verification_basis": "publisher_deposited_abstract: abstract and metadata read in supplied Crossref snapshot netflix2015.json; direct ACM page returned HTTP 403. Full text not read.",
+    "verified_claim": "The abstract describes Netflix recommendation/search algorithms and combines offline experimentation with A/B tests focused on retention and medium-term engagement.",
+    "limitation": "Industry context, not a trial of mood-based recommendations or native Mood Harbour. No subscriber figures extracted. Crossref records online publication in December 2015 and print publication in January 2016; year here follows online publication.",
+    "feature_use": "Rationale for separating offline ranking checks from later user evaluation; does not validate a local rule-based mood score or prove improved well-being.",
+    "reference_type": "research",
+    "verified_on": "2026-12-12",
+    "primary_urls": []
+  },
+  {
+    "id": "adomavicius_tuzhilin_2005",
+    "title": "Toward the next generation of recommender systems: a survey of the state-of-the-art and possible extensions",
+    "authors": [
+      "G. Adomavicius",
+      "A. Tuzhilin"
+    ],
+    "year": 2005,
+    "doi": "10.1109/tkde.2005.99",
+    "url": "https://doi.org/10.1109/tkde.2005.99",
+    "verification_basis": "metadata_only: supplied Crossref snapshot survey2005.json; IEEE page returned HTTP 202 with an empty body. No primary abstract or readable full text verified.",
+    "verified_claim": "Identity, authors, year and survey title verified.",
+    "limitation": "Cannot attribute detailed algorithm taxonomy, context-aware claims, or performance findings solely from this metadata.",
+    "feature_use": "Bibliographic background pointer for recommender systems; native catalog rules require their own explicit specification and evaluation.",
+    "reference_type": "research",
+    "verified_on": "2026-12-12",
+    "primary_urls": []
+  },
+  {
+    "id": "balban_2023",
+    "title": "Brief structured respiration practices enhance mood and reduce physiological arousal",
+    "authors": [
+      "Melis Yilmaz Balban",
+      "Eric Neri",
+      "Manuela M. Kogon",
+      "Lara Weed",
+      "Bita Nouriani",
+      "Booil Jo",
+      "Gary Holl",
+      "Jamie M. Zeitzer",
+      "David Spiegel",
+      "Andrew D. Huberman"
+    ],
+    "year": 2023,
+    "doi": "10.1016/j.xcrm.2022.100895",
+    "url": "https://doi.org/10.1016/j.xcrm.2022.100895",
+    "verification_basis": "primary_full_text: supplied PMC9873947 JATS XML breathing-fulltext.xml read, including article metadata, Summary, Results, Figure 1, STAR Methods and Limitations of the study; DOI and authors match Crossref.",
+    "verified_claim": "A remote randomized study enrolled 108 adults and compared daily five-minute breathing protocols with mindfulness meditation over 28 days. Cyclic sighing showed greater improvement in positive affect and reduction in respiratory rate than meditation. No significant HRV or resting-heart-rate changes were found. The study used WHOOP RMSSD summaries.",
+    "limitation": "Exploratory, retrospectively registered, small individual groups, remote adherence limitations, four weeks with no additional follow-up. WHOOP RMSSD is not HealthKit SDNN. It does not establish benefits for a shorter app exercise, generic paced breathing, immediate SDNN improvement, clinical treatment, or Mood Harbour itself.",
+    "feature_use": "Support an optional breathing activity as a research-informed design hypothesis; identify the protocol and dose accurately. Evaluate actual native implementation separately; do not market HRV improvement as established.",
+    "reference_type": "research",
+    "verified_on": "2026-12-12",
+    "primary_urls": [
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC9873947/"
+    ]
+  },
+  {
+    "id": "ryan_rigby_przybylski_2006",
+    "title": "The Motivational Pull of Video Games: A Self-Determination Theory Approach",
+    "authors": [
+      "Richard M. Ryan",
+      "C. Scott Rigby",
+      "Andrew Przybylski"
+    ],
+    "year": 2006,
+    "doi": "10.1007/s11031-006-9051-8",
+    "url": "https://doi.org/10.1007/s11031-006-9051-8",
+    "verification_basis": "primary_publisher_abstract: Springer article page returned HTTP 200 and its abstract was read; Crossref metadata matched. Full study methods and results not independently reviewed.",
+    "verified_claim": "The abstract describes four studies; perceived in-game autonomy and competence were associated with enjoyment, preferences and pre/post-play well-being changes. In an online multiplayer-game survey, autonomy, competence and relatedness predicted enjoyment and future play.",
+    "limitation": "Games context; associations and statistical prediction do not establish therapeutic benefit or prove that native app choice, badges, or progress indicators improve well-being.",
+    "feature_use": "Theory-informed rationale for voluntary activity choice and understandable controls/feedback; test whether users actually experience autonomy and competence.",
+    "reference_type": "research",
+    "verified_on": "2026-12-12",
+    "primary_urls": [
+      "https://link.springer.com/article/10.1007/s11031-006-9051-8"
+    ]
+  },
+  {
+    "id": "scheibehenne_greifeneder_todd_2010",
+    "title": "Can There Ever Be Too Many Options? A Meta-Analytic Review of Choice Overload",
+    "authors": [
+      "Benjamin Scheibehenne",
+      "Rainer Greifeneder",
+      "Peter M. Todd"
+    ],
+    "year": 2010,
+    "doi": "10.1086/651235",
+    "url": "https://doi.org/10.1086/651235",
+    "verification_basis": "primary_author_hosted_PDF: first-page abstract and opening text extracted with pypdf from https://www.scheibehenne.de/ScheibehenneGreifenederTodd2010.pdf; bibliographic identity matches Crossref.",
+    "verified_claim": "Meta-analysis of63 conditions from50 published/unpublished experiments (N=5036) reported an average effect size virtually zero with substantial between-study variability. Effects depend on conditions; a universal choice-overload claim is unsupported.",
+    "limitation": "No evidence that exactly five items is optimal for this app; pagination is a testable design heuristic, not a validated treatment.",
+    "feature_use": "Motivates evaluating choice presentation without assuming that fewer choices necessarily improve satisfaction.",
+    "reference_type": "research",
+    "verified_on": "2026-12-12",
+    "primary_urls": [
+      "https://www.scheibehenne.de/ScheibehenneGreifenederTodd2010.pdf"
+    ]
+  },
+  {
+    "id": "apple_healthkit_authorization",
+    "title": "Authorizing access to health data",
+    "authors": [
+      "Apple"
+    ],
+    "year": null,
+    "doi": null,
+    "url": "https://developer.apple.com/documentation/healthkit/authorizing-access-to-health-data",
+    "verification_basis": "official_technical_documentation: Apple DocC JSON returned HTTP 200 and primary content read on 2026-12-12.",
+    "verified_claim": "HealthKit requires per-data-type read/share authorization and usage descriptions. Health-data availability must be checked. HealthKit intentionally prevents distinguishing full read access from denied access for specific types; absence of samples does not establish absence of health history.",
+    "limitation": "Technical API guidance, not efficacy evidence. Documentation is version-sensitive; only availability-compatible APIs should be used. No participant or Health records were accessed.",
+    "feature_use": "Request only intended native HealthKit read types, explain the request, and provide a usable no-data path without asserting that empty results prove read denial.",
+    "reference_type": "technical_documentation",
+    "verified_on": "2026-12-12",
+    "primary_urls": [
+      "https://developer.apple.com/tutorials/data/documentation/healthkit/authorizing-access-to-health-data.json"
+    ]
+  },
+  {
+    "id": "wcag_2_2",
+    "title": "Web Content Accessibility Guidelines (WCAG) 2.2",
+    "authors": [
+      "World Wide Web Consortium (W3C)"
+    ],
+    "year": 2023,
+    "doi": null,
+    "url": "https://www.w3.org/TR/WCAG22/",
+    "verification_basis": "official_technical_standard: W3C recommendation text returned HTTP 200; SC 2.2.1, 2.2.2, 2.3.3 and 2.5.8 read.",
+    "verified_claim": "SC 2.3.3 (AAA) addresses disabling nonessential interaction-triggered motion. SC 2.5.8 (AA) specifies 24 by 24 CSS-pixel pointer targets with exceptions. SC 2.2.1 concerns adjustable time limits; SC 2.2.2 has specific automatic-motion and auto-update conditions.",
+    "limitation": "Web standard used as a design reference, not proof of native iOS conformance or efficacy. CSS pixels are not iOS points. The more-than-five-second condition in SC 2.2.2 must not be misrepresented as requiring a pause control for every short launch animation. 2023 denotes initial WCAG 2.2 Recommendation; current dated revision was not separately recorded.",
+    "feature_use": "Inform accessibility review of timing, motion controls and target sizes; separately verify native VoiceOver, Reduce Motion and platform sizing behavior.",
+    "reference_type": "technical_standard",
+    "verified_on": "2026-12-12",
+    "primary_urls": [
+      "https://www.w3.org/TR/WCAG22/"
+    ]
+  },
+  {
+    "id": "apple_healthkit_sdnn",
+    "title": "heartRateVariabilitySDNN",
+    "authors": [
+      "Apple"
+    ],
+    "year": null,
+    "doi": null,
+    "url": "https://developer.apple.com/documentation/healthkit/hkquantitytypeidentifier/heartratevariabilitysdnn",
+    "verification_basis": "official_primary_DocC_JSON: abstract and Discussion read from developer.apple.com tutorial data endpoint on2026-12-12",
+    "verified_claim": "HealthKit SDNN measures the standard deviation of normal heartbeat RR intervals, typically in milliseconds; this is a discrete quantity automatically sampled by Apple Watch.",
+    "limitation": "SDNN is not RMSSD; neither the presence nor magnitude of a historical measurement diagnoses current stress or validates app efficacy.",
+    "feature_use": "Label historical HRV correctly, show timestamps, and avoid a universal stress threshold.",
+    "reference_type": "technical",
+    "verified_on": "2026-12-12",
+    "primary_urls": [
+      "https://developer.apple.com/tutorials/data/documentation/healthkit/hkquantitytypeidentifier/heartratevariabilitysdnn.json"
+    ]
+  }
+]

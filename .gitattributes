@@ -1,0 +1,6 @@
+# Generated binary reports must not be interpreted as text diffs.
+*.pdf binary
+*.xlsx binary
+# New analysis tables use LF; original Phase1 raw exports remain untouched.
+analysis/phase2_catalog/*.csv text eol=lf
+analysis/phase2_catalog/tables/*.csv text eol=lf

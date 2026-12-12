@@ -1,0 +1,1 @@
+Independent pandas/CSV checks passed:1500 unique movie IDs;189/1500=.126 with providers;64 missing overviews;7500 title-region rows represent1500 movies, not7500 independent movies. All five regional counts and eight language counts match audit.json. Raw-source reconstruction and input SHA256 checks passed. Workbook formula totals match these controls.
